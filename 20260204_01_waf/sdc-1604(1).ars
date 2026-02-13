@@ -1,0 +1,12 @@
+
+DEFINE ipset serverip = { *.*.*.*:* };
+
+DEFINE ipset miosito = { *.*.*.*:32001 };
+
+DEFINE AR "IlMioSito"
+	CONDITION
+		net.ipdst is in serverip
+	ACTION
+		tcp.redirect"172.23.238.201"
+	;
+

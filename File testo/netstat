@@ -1,0 +1,853 @@
+Active Internet connections (servers and established)
+Proto Recv-Q Send-Q Local Address           Foreign Address         State       PID/Program name    
+tcp        0      0 0.0.0.0:5432            0.0.0.0:*               LISTEN      1226/docker-proxy   
+tcp        0      0 0.0.0.0:8000            0.0.0.0:*               LISTEN      1259/docker-proxy   
+tcp        0      0 127.0.0.53:53           0.0.0.0:*               LISTEN      654/systemd-resolve 
+tcp        0      0 127.0.0.1:631           0.0.0.0:*               LISTEN      84967/cupsd         
+tcp        0      0 0.0.0.0:22              0.0.0.0:*               LISTEN      782/sshd: /usr/sbin 
+tcp        0      0 172.24.235.131:56128    34.107.243.93:443       ESTABLISHED 83694/firefox       
+tcp        0      0 172.24.235.131:45772    34.120.208.123:443      ESTABLISHED 83694/firefox       
+tcp        0      0 172.24.235.131:57624    34.36.54.80:443         ESTABLISHED 83694/firefox       
+tcp6       0      0 :::5432                 :::*                    LISTEN      1233/docker-proxy   
+tcp6       0      0 :::8000                 :::*                    LISTEN      1266/docker-proxy   
+tcp6       0      0 ::1:631                 :::*                    LISTEN      84967/cupsd         
+tcp6       0      0 :::22                   :::*                    LISTEN      782/sshd: /usr/sbin 
+tcp6       0      0 ::1:3350                :::*                    LISTEN      778/xrdp-sesman     
+tcp6       0      0 ::1:3350                ::1:55362               TIME_WAIT   -                   
+udp        0      0 0.0.0.0:5353            0.0.0.0:*                           694/avahi-daemon: r 
+udp        0      0 127.0.0.53:53           0.0.0.0:*                           654/systemd-resolve 
+udp        0      0 172.24.235.131:68       172.24.224.1:67         ESTABLISHED 697/NetworkManager  
+udp        0      0 0.0.0.0:58742           0.0.0.0:*                           694/avahi-daemon: r 
+udp6       0      0 :::5353                 :::*                                694/avahi-daemon: r 
+udp6       0      0 :::50536                :::*                                694/avahi-daemon: r 
+raw6       0      0 :::58                   :::*                    7           697/NetworkManager  
+Active UNIX domain sockets (servers and established)
+Proto RefCnt Flags       Type       State         I-Node   PID/Program name     Path
+unix  2      [ ]         DGRAM                    14186    2208/gsd-rfkill      
+unix  3      [ ]         STREAM     CONNECTED     2601     1/init               /run/systemd/journal/stdout
+unix  3      [ ]         STREAM     CONNECTED     513951   85196/xrdp           
+unix  3      [ ]         STREAM     CONNECTED     18461    2185/gsd-a11y-setti  
+unix  3      [ ]         STREAM     CONNECTED     12934    1677/pipewire        
+unix  3      [ ]         STREAM     CONNECTED     6789     653/systemd-oomd     
+unix  3      [ ]         STREAM     CONNECTED     11755    1913/gnome-session-  
+unix  2      [ ACC ]     STREAM     LISTENING     10411    1/init               /run/acpid.socket
+unix  3      [ ]         DGRAM      CONNECTED     13541    655/systemd-timesyn  
+unix  3      [ ]         STREAM     CONNECTED     20360    1709/dbus-daemon     /run/user/1000/bus
+unix  3      [ ]         STREAM     CONNECTED     1513     1679/pulseaudio      
+unix  3      [ ]         STREAM     CONNECTED     15559    1300/containerd-shi  /run/containerd/s/ded1d1f18a26927f7d80270545efbfe371f1de72e15a53393bc332c2175c8d54
+unix  2      [ ACC ]     STREAM     LISTENING     10413    1/init               /run/avahi-daemon/socket
+unix  3      [ ]         STREAM     CONNECTED     143254   2191/ibus-daemon     @/home/its/.cache/ibus/dbus-jv6gKWKN
+unix  3      [ ]         STREAM     CONNECTED     7789     2223/gsd-wacom       
+unix  3      [ ]         STREAM     CONNECTED     18471    2190/gsd-color       
+unix  2      [ ACC ]     STREAM     LISTENING     6938     1326/containerd-shi  /run/containerd/s/59416134732d2859e7a30047595bcc488c720fe0f90c1b4a18159cbe2efed056
+unix  3      [ ]         STREAM     CONNECTED     5849     725/avahi-daemon: c  
+unix  3      [ ]         STREAM     CONNECTED     6814     653/systemd-oomd     
+unix  3      [ ]         STREAM     CONNECTED     48168    1709/dbus-daemon     /run/user/1000/bus
+unix  3      [ ]         STREAM     CONNECTED     17657    1967/gnome-shell     
+unix  3      [ ]         STREAM     CONNECTED     13024    695/@dbus-daemon     /run/dbus/system_bus_socket
+unix  3      [ ]         STREAM     CONNECTED     497848   81164/fwupd          
+unix  3      [ ]         STREAM     CONNECTED     1582     2322/ibus-portal     
+unix  3      [ ]         STREAM     CONNECTED     15864    2061/goa-daemon      
+unix  3      [ ]         STREAM     CONNECTED     494443   83694/firefox        
+unix  3      [ ]         STREAM     CONNECTED     6137     1/init               /run/systemd/journal/stdout
+unix  3      [ ]         STREAM     CONNECTED     9895     1709/dbus-daemon     /run/user/1000/bus
+unix  3      [ ]         STREAM     CONNECTED     2676     695/@dbus-daemon     /run/dbus/system_bus_socket
+unix  2      [ ACC ]     STREAM     LISTENING     10417    1/init               /run/dbus/system_bus_socket
+unix  3      [ ]         STREAM     CONNECTED     513676   84079/firefox        
+unix  3      [ ]         STREAM     CONNECTED     40599    7647/gnome-calendar  
+unix  3      [ ]         STREAM     CONNECTED     13629    712/snapd            
+unix  2      [ ACC ]     STREAM     LISTENING     10419    1/init               /run/docker.sock
+unix  3      [ ]         STREAM     CONNECTED     35860    5435/gvfsd-http      
+unix  3      [ ]         STREAM     CONNECTED     17713    2458/xdg-desktop-po  
+unix  3      [ ]         STREAM     CONNECTED     10961    1688/Xorg            @/tmp/.X11-unix/X10
+unix  2      [ ACC ]     STREAM     LISTENING     10421    1/init               /run/snapd.socket
+unix  3      [ ]         STREAM     CONNECTED     485294   81164/fwupd          
+unix  3      [ ]         STREAM     CONNECTED     11802    2230/gsd-xsettings   
+unix  3      [ ]         STREAM     CONNECTED     9949     1/init               /run/systemd/journal/stdout
+unix  3      [ ]         STREAM     CONNECTED     14141    2046/upowerd         
+unix  3      [ ]         STREAM     CONNECTED     15818    1/init               /run/systemd/journal/stdout
+unix  2      [ ACC ]     STREAM     LISTENING     10423    1/init               /run/snapd-snap.socket
+unix  3      [ ]         STREAM     CONNECTED     1536     1/init               /run/systemd/journal/stdout
+unix  3      [ ]         STREAM     CONNECTED     7754     695/@dbus-daemon     /run/dbus/system_bus_socket
+unix  3      [ ]         STREAM     CONNECTED     15768    1/init               /run/systemd/journal/stdout
+unix  3      [ ]         STREAM     CONNECTED     13044    2203/gsd-print-noti  
+unix  3      [ ]         STREAM     CONNECTED     14931    2196/gsd-media-keys  
+unix  2      [ ACC ]     STREAM     LISTENING     10425    1/init               /run/uuidd/request
+unix  3      [ ]         STREAM     CONNECTED     11811    1/init               /run/systemd/journal/stdout
+unix  3      [ ]         STREAM     CONNECTED     17675    2245/gsd-disk-utili  
+unix  3      [ ]         STREAM     CONNECTED     11455    718/wpa_supplicant   
+unix  3      [ ]         STREAM     CONNECTED     14169    2184/sh              
+unix  3      [ ]         STREAM     CONNECTED     9964     695/@dbus-daemon     /run/dbus/system_bus_socket
+unix  3      [ ]         STREAM     CONNECTED     567447   1742/xrdp-chansrv    /run/xrdp/sockdir/xrdp_chansrv_socket_10
+unix  3      [ ]         STREAM     CONNECTED     12285    4575/update-notifie  
+unix  2      [ ]         DGRAM                    15848    1967/gnome-shell     
+unix  3      [ ]         STREAM     CONNECTED     7686     695/@dbus-daemon     /run/dbus/system_bus_socket
+unix  3      [ ]         STREAM     CONNECTED     2737     767/containerd       /run/containerd/containerd.sock
+unix  3      [ ]         STREAM     CONNECTED     331940   1688/Xorg            @/tmp/.X11-unix/X10
+unix  3      [ ]         STREAM     CONNECTED     7767     2099/evolution-addr  
+unix  3      [ ]         STREAM     CONNECTED     15908    2218/gsd-smartcard   
+unix  3      [ ]         DGRAM      CONNECTED     13540    655/systemd-timesyn  
+unix  3      [ ]         SEQPACKET  CONNECTED     560130   84079/firefox        
+unix  3      [ ]         STREAM     CONNECTED     556731   83694/firefox        
+unix  3      [ ]         STREAM     CONNECTED     14164    2169/gjs             
+unix  3      [ ]         STREAM     CONNECTED     962      1/init               /run/systemd/journal/stdout
+unix  3      [ ]         STREAM     CONNECTED     9986     1709/dbus-daemon     /run/user/1000/bus
+unix  3      [ ]         STREAM     CONNECTED     9489     1/init               /run/systemd/journal/stdout
+unix  3      [ ]         STREAM     CONNECTED     559757   84542/gedit          
+unix  3      [ ]         STREAM     CONNECTED     7804     2358/gjs             
+unix  3      [ ]         STREAM     CONNECTED     14913    1687/gnome-session-  
+unix  3      [ ]         STREAM     CONNECTED     5836     694/avahi-daemon: r  
+unix  2      [ ]         DGRAM                    12946    1677/pipewire        
+unix  3      [ ]         STREAM     CONNECTED     14953    1688/Xorg            @/tmp/.X11-unix/X10
+unix  3      [ ]         STREAM     CONNECTED     1572     2246/xdg-desktop-po  
+unix  3      [ ]         STREAM     CONNECTED     14195    2208/gsd-rfkill      
+unix  3      [ ]         STREAM     CONNECTED     8497     1/init               /run/systemd/journal/stdout
+unix  3      [ ]         STREAM     CONNECTED     897      653/systemd-oomd     
+unix  3      [ ]         STREAM     CONNECTED     159322   2344/xdg-desktop-po  
+unix  3      [ ]         STREAM     CONNECTED     11125    2545/snapd-desktop-  
+unix  3      [ ]         STREAM     CONNECTED     11836    1/init               /run/systemd/journal/stdout
+unix  3      [ ]         STREAM     CONNECTED     6044     1/init               /run/systemd/journal/stdout
+unix  3      [ ]         STREAM     CONNECTED     14635    767/containerd       /run/containerd/containerd.sock
+unix  3      [ ]         STREAM     CONNECTED     3441     1/init               /run/systemd/journal/stdout
+unix  3      [ ]         STREAM     CONNECTED     12922    1678/pipewire-media  
+unix  3      [ ]         STREAM     CONNECTED     13639    716/systemd-logind   
+unix  3      [ ]         STREAM     CONNECTED     11081    2191/ibus-daemon     @/home/its/.cache/ibus/dbus-jv6gKWKN
+unix  3      [ ]         STREAM     CONNECTED     7139     1709/dbus-daemon     /run/user/1000/bus
+unix  3      [ ]         STREAM     CONNECTED     11768    1967/gnome-shell     
+unix  3      [ ]         STREAM     CONNECTED     8537     1/init               /run/systemd/journal/stdout
+unix  3      [ ]         STREAM     CONNECTED     1588     1967/gnome-shell     
+unix  3      [ ]         STREAM     CONNECTED     10029    1709/dbus-daemon     /run/user/1000/bus
+unix  3      [ ]         STREAM     CONNECTED     15740    1696/rtkit-daemon    
+unix  3      [ ]         STREAM     CONNECTED     494505   83694/firefox        
+unix  3      [ ]         STREAM     CONNECTED     14166    1709/dbus-daemon     /run/user/1000/bus
+unix  3      [ ]         STREAM     CONNECTED     513588   83911/firefox        
+unix  3      [ ]         STREAM     CONNECTED     8011     1688/Xorg            @/tmp/.X11-unix/X10
+unix  3      [ ]         STREAM     CONNECTED     7784     2195/gsd-keyboard    
+unix  3      [ ]         STREAM     CONNECTED     4062     1967/gnome-shell     
+unix  3      [ ]         STREAM     CONNECTED     14612    706/python3          
+unix  3      [ ]         SEQPACKET  CONNECTED     516361   84210/firefox        
+unix  3      [ ]         STREAM     CONNECTED     11781    2192/gsd-datetime    
+unix  3      [ ]         STREAM     CONNECTED     556729   83694/firefox        
+unix  3      [ ]         STREAM     CONNECTED     557538   84542/gedit          
+unix  3      [ ]         STREAM     CONNECTED     39710    7647/gnome-calendar  
+unix  3      [ ]         STREAM     CONNECTED     11835    1/init               /run/systemd/journal/stdout
+unix  2      [ ]         DGRAM      CONNECTED     14153    2147/packagekitd     
+unix  3      [ ]         STREAM     CONNECTED     6138     1/init               /run/systemd/journal/stdout
+unix  3      [ ]         STREAM     CONNECTED     9479     1/init               /run/systemd/journal/stdout
+unix  3      [ ]         STREAM     CONNECTED     14575    718/wpa_supplicant   
+unix  3      [ ]         STREAM     CONNECTED     5800     654/systemd-resolve  
+unix  2      [ ]         DGRAM                    221115   2344/xdg-desktop-po  
+unix  3      [ ]         STREAM     CONNECTED     1589     2154/gvfsd-trash     /run/user/1000/gvfsd/socket-Uuqk5ZJo
+unix  3      [ ]         STREAM     CONNECTED     11784    2193/gsd-housekeepi  
+unix  3      [ ]         STREAM     CONNECTED     5996     1/init               /run/systemd/journal/stdout
+unix  2      [ ]         DGRAM      CONNECTED     12606    771/ModemManager     
+unix  3      [ ]         STREAM     CONNECTED     562332   1/init               /run/systemd/journal/stdout
+unix  3      [ ]         STREAM     CONNECTED     18217    1843/dbus-daemon     /run/user/1000/at-spi/bus_10.0
+unix  3      [ ]         STREAM     CONNECTED     19489    695/@dbus-daemon     /run/dbus/system_bus_socket
+unix  3      [ ]         STREAM     CONNECTED     14135    1843/dbus-daemon     /run/user/1000/at-spi/bus_10.0
+unix  3      [ ]         STREAM     CONNECTED     163479   8661/gvfsd-network   /run/user/1000/gvfsd/socket-bmvqC01y
+unix  3      [ ]         STREAM     CONNECTED     7150     1967/gnome-shell     
+unix  3      [ ]         STREAM     CONNECTED     5855     767/containerd       
+unix  3      [ ]         STREAM     CONNECTED     173141   2344/xdg-desktop-po  
+unix  3      [ ]         STREAM     CONNECTED     11807    1843/dbus-daemon     /run/user/1000/at-spi/bus_10.0
+unix  2      [ ]         STREAM     CONNECTED     17664    2203/gsd-print-noti  
+unix  3      [ ]         STREAM     CONNECTED     15904    2208/gsd-rfkill      
+unix  2      [ ]         DGRAM      CONNECTED     13535    655/systemd-timesyn  
+unix  3      [ ]         SEQPACKET  CONNECTED     556965   84278/firefox        
+unix  3      [ ]         STREAM     CONNECTED     556730   83694/firefox        
+unix  3      [ ]         STREAM     CONNECTED     14137    2045/evolution-sour  
+unix  3      [ ]         STREAM     CONNECTED     8393     695/@dbus-daemon     /run/dbus/system_bus_socket
+unix  3      [ ]         STREAM     CONNECTED     7801     2358/gjs             
+unix  3      [ ]         STREAM     CONNECTED     14941    2245/gsd-disk-utili  
+unix  3      [ ]         STREAM     CONNECTED     4068     1967/gnome-shell     
+unix  3      [ ]         STREAM     CONNECTED     12976    1937/gnome-session-  
+unix  3      [ ]         STREAM     CONNECTED     11788    2220/gsd-sound       
+unix  2      [ ]         DGRAM      CONNECTED     13636    715/cron             
+unix  3      [ ]         STREAM     CONNECTED     562336   84542/gedit          
+unix  3      [ ]         STREAM     CONNECTED     13043    1/init               /run/systemd/journal/stdout
+unix  3      [ ]         STREAM     CONNECTED     14146    2069/evolution-cale  
+unix  3      [ ]         STREAM     CONNECTED     15855    2046/upowerd         
+unix  3      [ ]         STREAM     CONNECTED     14231    1709/dbus-daemon     /run/user/1000/bus
+unix  2      [ ]         DGRAM                    3936     1670/systemd         /run/user/1000/systemd/notify
+unix  3      [ ]         STREAM     CONNECTED     7350     1/init               /run/systemd/journal/stdout
+unix  3      [ ]         STREAM     CONNECTED     18467    2193/gsd-housekeepi  
+unix  3      [ ]         STREAM     CONNECTED     7148     2164/at-spi2-regist  
+unix  2      [ ACC ]     STREAM     LISTENING     3939     1670/systemd         /run/user/1000/systemd/private
+unix  3      [ ]         STREAM     CONNECTED     5875     777/python3          
+unix  3      [ ]         STREAM     CONNECTED     14608    771/ModemManager     
+unix  3      [ ]         STREAM     CONNECTED     512747   84542/gedit          
+unix  3      [ ]         STREAM     CONNECTED     492239   695/@dbus-daemon     /run/dbus/system_bus_socket
+unix  3      [ ]         STREAM     CONNECTED     10121    1709/dbus-daemon     /run/user/1000/bus
+unix  2      [ ACC ]     STREAM     LISTENING     3945     1670/systemd         /run/user/1000/bus
+unix  2      [ ]         DGRAM                    557182   83694/firefox        
+unix  3      [ ]         STREAM     CONNECTED     17719    695/@dbus-daemon     /run/dbus/system_bus_socket
+unix  3      [ ]         STREAM     CONNECTED     14179    2195/gsd-keyboard    
+unix  3      [ ]         STREAM     CONNECTED     11022    1/init               /run/systemd/journal/stdout
+unix  3      [ ]         STREAM     CONNECTED     8536     695/@dbus-daemon     /run/dbus/system_bus_socket
+unix  3      [ ]         STREAM     CONNECTED     957      1/init               /run/systemd/journal/stdout
+unix  3      [ ]         STREAM     CONNECTED     10371    1/init               /run/systemd/io.system.ManagedOOM
+unix  3      [ ]         STREAM     CONNECTED     513671   83916/firefox        
+unix  3      [ ]         STREAM     CONNECTED     9998     2139/gvfs-goa-volum  
+unix  2      [ ACC ]     STREAM     LISTENING     3947     1670/systemd         /run/user/1000/gnupg/S.dirmngr
+unix  2      [ ]         DGRAM      CONNECTED     254234   48508/hv_vss_daemon  
+unix  3      [ ]         STREAM     CONNECTED     17699    2315/ibus-x11        
+unix  3      [ ]         STREAM     CONNECTED     7777     1688/Xorg            @/tmp/.X11-unix/X10
+unix  3      [ ]         STREAM     CONNECTED     15883    2092/gvfs-udisks2-v  
+unix  2      [ ]         DGRAM      CONNECTED     14926    708/polkitd          
+unix  2      [ ACC ]     STREAM     LISTENING     3949     1670/systemd         /run/user/1000/gnupg/S.gpg-agent.browser
+unix  2      [ ACC ]     STREAM     LISTENING     3420     704/irqbalance       /run/irqbalance/irqbalance704.sock
+unix  3      [ ]         STREAM     CONNECTED     6045     1/init               /run/systemd/journal/stdout
+unix  2      [ ACC ]     STREAM     LISTENING     3951     1670/systemd         /run/user/1000/gnupg/S.gpg-agent.extra
+unix  3      [ ]         STREAM     CONNECTED     1450     767/containerd       
+unix  3      [ ]         STREAM     CONNECTED     1568     1709/dbus-daemon     /run/user/1000/bus
+unix  3      [ ]         STREAM     CONNECTED     15888    1688/Xorg            @/tmp/.X11-unix/X10
+unix  2      [ ACC ]     STREAM     LISTENING     3953     1670/systemd         /run/user/1000/gnupg/S.gpg-agent.ssh
+unix  3      [ ]         STREAM     CONNECTED     2680     695/@dbus-daemon     /run/dbus/system_bus_socket
+unix  3      [ ]         STREAM     CONNECTED     513670   83694/firefox        
+unix  3      [ ]         STREAM     CONNECTED     40598    7647/gnome-calendar  
+unix  3      [ ]         STREAM     CONNECTED     7847     2472/gjs             
+unix  2      [ ACC ]     STREAM     LISTENING     3955     1670/systemd         /run/user/1000/gnupg/S.gpg-agent
+unix  3      [ ]         STREAM     CONNECTED     11019    1/init               /run/systemd/journal/stdout
+unix  2      [ ACC ]     STREAM     LISTENING     3957     1670/systemd         /run/user/1000/pipewire-0
+unix  3      [ ]         SEQPACKET  CONNECTED     556964   83694/firefox        
+unix  3      [ ]         STREAM     CONNECTED     560131   83694/firefox        
+unix  3      [ ]         STREAM     CONNECTED     556732   83872/firefox        
+unix  3      [ ]         STREAM     CONNECTED     7844     1688/Xorg            @/tmp/.X11-unix/X10
+unix  3      [ ]         STREAM     CONNECTED     16404    1/init               /run/systemd/journal/stdout
+unix  3      [ ]         STREAM     CONNECTED     15849    1967/gnome-shell     
+unix  2      [ ACC ]     STREAM     LISTENING     3959     1670/systemd         /run/user/1000/pk-debconf-socket
+unix  3      [ ]         STREAM     CONNECTED     14943    1/init               /run/systemd/journal/stdout
+unix  3      [ ]         STREAM     CONNECTED     7774     2185/gsd-a11y-setti  
+unix  2      [ ]         DGRAM      CONNECTED     11766    1937/gnome-session-  
+unix  3      [ ]         STREAM     CONNECTED     7125     1688/Xorg            
+unix  2      [ ACC ]     STREAM     LISTENING     3961     1670/systemd         /run/user/1000/pulse/native
+unix  3      [ ]         STREAM     CONNECTED     13583    655/systemd-timesyn  
+unix  3      [ ]         STREAM     CONNECTED     491043   1/init               /run/systemd/journal/stdout
+unix  3      [ ]         STREAM     CONNECTED     43848    1709/dbus-daemon     /run/user/1000/bus
+unix  3      [ ]         STREAM     CONNECTED     11008    1/init               /run/systemd/journal/stdout
+unix  3      [ ]         DGRAM      CONNECTED     12988    1/init               
+unix  3      [ ]         STREAM     CONNECTED     14021    1709/dbus-daemon     /run/user/1000/bus
+unix  2      [ ACC ]     STREAM     LISTENING     3963     1670/systemd         /run/user/1000/snapd-session-agent.socket
+unix  3      [ ]         STREAM     CONNECTED     11806    2267/evolution-alar  
+unix  3      [ ]         STREAM     CONNECTED     6144     1/init               /run/systemd/journal/stdout
+unix  3      [ ]         STREAM     CONNECTED     13010    1709/dbus-daemon     /run/user/1000/bus
+unix  3      [ ]         STREAM     CONNECTED     7684     695/@dbus-daemon     /run/dbus/system_bus_socket
+unix  2      [ ACC ]     STREAM     LISTENING     3965     1670/systemd         /run/user/1000/speech-dispatcher/speechd.sock
+unix  3      [ ]         STREAM     CONNECTED     4075     2081/goa-identity-s  
+unix  3      [ ]         STREAM     CONNECTED     7136     2037/gnome-shell-ca  
+unix  3      [ ]         STREAM     CONNECTED     14701    767/containerd       
+unix  3      [ ]         STREAM     CONNECTED     512748   84542/gedit          
+unix  3      [ ]         STREAM     CONNECTED     169504   2154/gvfsd-trash     /run/user/1000/gvfsd/socket-Z2yiCpaU
+unix  3      [ ]         STREAM     CONNECTED     11750    1837/at-spi-bus-lau  
+unix  3      [ ]         STREAM     CONNECTED     13591    1/init               /run/systemd/journal/stdout
+unix  3      [ ]         DGRAM      CONNECTED     13542    655/systemd-timesyn  
+unix  3      [ ]         STREAM     CONNECTED     17676    695/@dbus-daemon     /run/dbus/system_bus_socket
+unix  3      [ ]         STREAM     CONNECTED     14143    2069/evolution-cale  
+unix  3      [ ]         SEQPACKET  CONNECTED     557180   83694/firefox        
+unix  3      [ ]         STREAM     CONNECTED     1567     1709/dbus-daemon     /run/user/1000/bus
+unix  3      [ ]         STREAM     CONNECTED     9513     695/@dbus-daemon     /run/dbus/system_bus_socket
+unix  3      [ ]         STREAM     CONNECTED     518457   1688/Xorg            @/tmp/.X11-unix/X10
+unix  3      [ ]         STREAM     CONNECTED     8010     1/init               /run/systemd/journal/stdout
+unix  3      [ ]         STREAM     CONNECTED     7763     2099/evolution-addr  
+unix  3      [ ]         STREAM     CONNECTED     4034     1843/dbus-daemon     
+unix  3      [ ]         STREAM     CONNECTED     14015    1709/dbus-daemon     
+unix  3      [ ]         STREAM     CONNECTED     162675   1688/Xorg            @/tmp/.X11-unix/X10
+unix  3      [ ]         STREAM     CONNECTED     18493    1709/dbus-daemon     /run/user/1000/bus
+unix  3      [ ]         STREAM     CONNECTED     1542     1/init               /run/systemd/journal/stdout
+unix  3      [ ]         STREAM     CONNECTED     162682   2344/xdg-desktop-po  
+unix  2      [ ]         DGRAM                    11123    2545/snapd-desktop-  
+unix  3      [ ]         STREAM     CONNECTED     10011    2154/gvfsd-trash     /run/user/1000/gvfsd/socket-K4WjrsPL
+unix  3      [ ]         STREAM     CONNECTED     7732     695/@dbus-daemon     /run/dbus/system_bus_socket
+unix  3      [ ]         STREAM     CONNECTED     494444   84289/firefox        
+unix  3      [ ]         STREAM     CONNECTED     18470    1709/dbus-daemon     /run/user/1000/bus
+unix  3      [ ]         STREAM     CONNECTED     2602     1/init               /run/systemd/journal/stdout
+unix  3      [ ]         STREAM     CONNECTED     20894    4575/update-notifie  
+unix  3      [ ]         STREAM     CONNECTED     10074    712/snapd            /run/snapd-snap.socket
+unix  3      [ ]         STREAM     CONNECTED     6881     842/dockerd          
+unix  3      [ ]         STREAM     CONNECTED     512542   2191/ibus-daemon     @/home/its/.cache/ibus/dbus-jv6gKWKN
+unix  3      [ ]         DGRAM      CONNECTED     12989    1/init               
+unix  3      [ ]         STREAM     CONNECTED     12928    1/init               /run/systemd/journal/stdout
+unix  3      [ ]         STREAM     CONNECTED     11418    697/NetworkManager   
+unix  3      [ ]         STREAM     CONNECTED     562333   1/init               /run/systemd/journal/stdout
+unix  3      [ ]         STREAM     CONNECTED     11812    2315/ibus-x11        
+unix  3      [ ]         STREAM     CONNECTED     14165    2169/gjs             
+unix  3      [ ]         STREAM     CONNECTED     330384   1843/dbus-daemon     /run/user/1000/at-spi/bus_10.0
+unix  3      [ ]         STREAM     CONNECTED     7766     2099/evolution-addr  
+unix  3      [ ]         STREAM     CONNECTED     14016    1709/dbus-daemon     
+unix  3      [ ]         STREAM     CONNECTED     12593    782/sshd: /usr/sbin  
+unix  3      [ ]         STREAM     CONNECTED     11024    1/init               /run/systemd/journal/stdout
+unix  3      [ ]         STREAM     CONNECTED     6140     1/init               /run/systemd/journal/stdout
+unix  2      [ ]         DGRAM      CONNECTED     14580    709/rsyslogd         
+unix  3      [ ]         STREAM     CONNECTED     560132   84079/firefox        
+unix  3      [ ]         STREAM     CONNECTED     324272   695/@dbus-daemon     /run/dbus/system_bus_socket
+unix  3      [ ]         STREAM     CONNECTED     14965    1843/dbus-daemon     /run/user/1000/at-spi/bus_10.0
+unix  3      [ ]         STREAM     CONNECTED     557184   83694/firefox        
+unix  3      [ ]         SEQPACKET  CONNECTED     557177   83694/firefox        
+unix  3      [ ]         STREAM     CONNECTED     12286    4575/update-notifie  
+unix  3      [ ]         STREAM     CONNECTED     19492    1843/dbus-daemon     /run/user/1000/at-spi/bus_10.0
+unix  3      [ ]         STREAM     CONNECTED     8492     1709/dbus-daemon     /run/user/1000/bus
+unix  3      [ ]         STREAM     CONNECTED     11433    1/init               /run/systemd/journal/stdout
+unix  3      [ ]         STREAM     CONNECTED     513950   85196/xrdp           
+unix  3      [ ]         STREAM     CONNECTED     330383   53066/seahorse       
+unix  3      [ ]         STREAM     CONNECTED     10940    1/init               /run/systemd/journal/stdout
+unix  2      [ ACC ]     STREAM     LISTENING     4029     1843/dbus-daemon     /run/user/1000/at-spi/bus_10.0
+unix  2      [ ]         DGRAM      CONNECTED     5814     654/systemd-resolve  
+unix  3      [ ]         STREAM     CONNECTED     48186    8832/gvfsd-dnssd     
+unix  3      [ ]         STREAM     CONNECTED     13207    2883/snap            
+unix  3      [ ]         STREAM     CONNECTED     14958    1843/dbus-daemon     /run/user/1000/at-spi/bus_10.0
+unix  3      [ ]         STREAM     CONNECTED     11023    1/init               /run/systemd/journal/stdout
+unix  3      [ ]         STREAM     CONNECTED     15850    1967/gnome-shell     
+unix  3      [ ]         STREAM     CONNECTED     512751   2191/ibus-daemon     @/home/its/.cache/ibus/dbus-jv6gKWKN
+unix  3      [ ]         STREAM     CONNECTED     22127    4575/update-notifie  
+unix  3      [ ]         STREAM     CONNECTED     1018     695/@dbus-daemon     /run/dbus/system_bus_socket
+unix  3      [ ]         DGRAM      CONNECTED     5341     1/init               /run/systemd/notify
+unix  3      [ ]         STREAM     CONNECTED     17698    2315/ibus-x11        
+unix  3      [ ]         STREAM     CONNECTED     16418    1709/dbus-daemon     /run/user/1000/bus
+unix  3      [ ]         STREAM     CONNECTED     14196    695/@dbus-daemon     /run/dbus/system_bus_socket
+unix  3      [ ]         STREAM     CONNECTED     15897    2190/gsd-color       
+unix  3      [ ]         STREAM     CONNECTED     7132     1709/dbus-daemon     /run/user/1000/bus
+unix  2      [ ACC ]     STREAM     LISTENING     8447     1937/gnome-session-  /tmp/.ICE-unix/1937
+unix  2      [ ACC ]     STREAM     LISTENING     5344     1/init               /run/systemd/private
+unix  3      [ ]         STREAM     CONNECTED     166311   1843/dbus-daemon     /run/user/1000/at-spi/bus_10.0
+unix  3      [ ]         STREAM     CONNECTED     41595    8661/gvfsd-network   
+unix  3      [ ]         STREAM     CONNECTED     2681     695/@dbus-daemon     /run/dbus/system_bus_socket
+unix  3      [ ]         SEQPACKET  CONNECTED     557178   83764/crashhelper    
+unix  3      [ ]         STREAM     CONNECTED     12927    1/init               /run/systemd/journal/stdout
+unix  2      [ ACC ]     STREAM     LISTENING     5346     1/init               /run/systemd/userdb/io.systemd.DynamicUser
+unix  3      [ ]         STREAM     CONNECTED     7147     2164/at-spi2-regist  
+unix  3      [ ]         STREAM     CONNECTED     7760     2086/dconf-service   
+unix  3      [ ]         STREAM     CONNECTED     13686    840/kerneloops       
+unix  3      [ ]         STREAM     CONNECTED     14583    694/avahi-daemon: r  
+unix  3      [ ]         STREAM     CONNECTED     5835     654/systemd-resolve  
+unix  2      [ ACC ]     STREAM     LISTENING     5347     1/init               /run/systemd/io.system.ManagedOOM
+unix  3      [ ]         STREAM     CONNECTED     11007    1/init               /run/systemd/journal/stdout
+unix  3      [ ]         STREAM     CONNECTED     11769    2045/evolution-sour  
+unix  3      [ ]         STREAM     CONNECTED     7138     1709/dbus-daemon     /run/user/1000/bus
+unix  3      [ ]         STREAM     CONNECTED     38375    1/init               /run/systemd/journal/stdout
+unix  3      [ ]         STREAM     CONNECTED     11020    1/init               /run/systemd/journal/stdout
+unix  3      [ ]         STREAM     CONNECTED     32518    1843/dbus-daemon     /run/user/1000/at-spi/bus_10.0
+unix  3      [ ]         STREAM     CONNECTED     7817     2344/xdg-desktop-po  
+unix  3      [ ]         STREAM     CONNECTED     7144     2092/gvfs-udisks2-v  
+unix  3      [ ]         STREAM     CONNECTED     14613    706/python3          
+unix  3      [ ]         STREAM     CONNECTED     13520    655/systemd-timesyn  
+unix  3      [ ]         STREAM     CONNECTED     13091    1/init               /run/systemd/journal/stdout
+unix  3      [ ]         STREAM     CONNECTED     11798    2267/evolution-alar  
+unix  3      [ ]         STREAM     CONNECTED     9880     1709/dbus-daemon     /run/user/1000/bus
+unix  2      [ ACC ]     STREAM     LISTENING     5355     1/init               /run/lvm/lvmpolld.socket
+unix  3      [ ]         STREAM     CONNECTED     11808    2344/xdg-desktop-po  
+unix  3      [ ]         STREAM     CONNECTED     15366    842/dockerd          
+unix  3      [ ]         STREAM     CONNECTED     564472   1688/Xorg            /run/xrdp/sockdir/xrdp_display_10
+unix  3      [ ]         SEQPACKET  CONNECTED     557181   83764/crashhelper    
+unix  3      [ ]         STREAM     CONNECTED     38374    1/init               /run/systemd/journal/stdout
+unix  3      [ ]         STREAM     CONNECTED     18457    1843/dbus-daemon     /run/user/1000/at-spi/bus_10.0
+unix  2      [ ACC ]     STREAM     LISTENING     7126     1688/Xorg            /run/xrdp/sockdir/xrdp_display_10
+unix  2      [ ]         DGRAM                    5357     1/init               /run/systemd/journal/syslog
+unix  3      [ ]         STREAM     CONNECTED     7800     2358/gjs             
+unix  2      [ ]         DGRAM                    7127     1688/Xorg            /run/xrdp/sockdir/xrdp_disconnect_display_10
+unix  3      [ ]         STREAM     CONNECTED     13633    715/cron             
+unix  2      [ ACC ]     STREAM     LISTENING     5359     1/init               /run/systemd/fsck.progress
+unix  3      [ ]         STREAM     CONNECTED     17716    2458/xdg-desktop-po  
+unix  3      [ ]         STREAM     CONNECTED     11799    2267/evolution-alar  
+unix  3      [ ]         STREAM     CONNECTED     13019    1/init               /run/systemd/journal/stdout
+unix  3      [ ]         STREAM     CONNECTED     15876    2081/goa-identity-s  
+unix  3      [ ]         STREAM     CONNECTED     6143     1/init               /run/systemd/journal/stdout
+unix  3      [ ]         STREAM     CONNECTED     163477   2344/xdg-desktop-po  
+unix  3      [ ]         STREAM     CONNECTED     14150    2147/packagekitd     
+unix  22     [ ]         DGRAM      CONNECTED     5366     1/init               /run/systemd/journal/dev-log
+unix  3      [ ]         STREAM     CONNECTED     1534     1/init               /run/systemd/journal/stdout
+unix  3      [ ]         STREAM     CONNECTED     10483    695/@dbus-daemon     /run/dbus/system_bus_socket
+unix  3      [ ]         STREAM     CONNECTED     2677     695/@dbus-daemon     /run/dbus/system_bus_socket
+unix  9      [ ]         DGRAM      CONNECTED     5368     1/init               /run/systemd/journal/socket
+unix  3      [ ]         STREAM     CONNECTED     559238   1/init               /run/systemd/journal/stdout
+unix  3      [ ]         STREAM     CONNECTED     18469    2208/gsd-rfkill      
+unix  3      [ ]         STREAM     CONNECTED     12591    716/systemd-logind   
+unix  2      [ ACC ]     STREAM     LISTENING     5370     1/init               /run/systemd/journal/stdout
+unix  3      [ ]         STREAM     CONNECTED     3028     1/init               /run/systemd/journal/stdout
+unix  2      [ ACC ]     STREAM     LISTENING     6093     1953/gnome-keyring-  /run/user/1000/keyring/control
+unix  2      [ ]         DGRAM      CONNECTED     14014    1709/dbus-daemon     
+unix  2      [ ACC ]     SEQPACKET  LISTENING     5372     1/init               /run/udev/control
+unix  3      [ ]         DGRAM      CONNECTED     5343     1/init               
+unix  3      [ ]         STREAM     CONNECTED     15854    2037/gnome-shell-ca  
+unix  3      [ ]         STREAM     CONNECTED     327799   53066/seahorse       
+unix  3      [ ]         STREAM     CONNECTED     22945    1709/dbus-daemon     /run/user/1000/bus
+unix  3      [ ]         STREAM     CONNECTED     17661    1709/dbus-daemon     /run/user/1000/bus
+unix  2      [ ACC ]     STREAM     LISTENING     6094     1953/gnome-keyring-  /run/user/1000/keyring/ssh
+unix  3      [ ]         STREAM     CONNECTED     14934    2215/gsd-sharing     
+unix  3      [ ]         STREAM     CONNECTED     7768     2135/gvfs-gphoto2-v  
+unix  3      [ ]         STREAM     CONNECTED     7137     2037/gnome-shell-ca  
+unix  3      [ ]         STREAM     CONNECTED     4035     1843/dbus-daemon     
+unix  3      [ ]         STREAM     CONNECTED     5848     694/avahi-daemon: r  
+unix  3      [ ]         STREAM     CONNECTED     525092   1709/dbus-daemon     /run/user/1000/bus
+unix  3      [ ]         STREAM     CONNECTED     11797    2245/gsd-disk-utili  
+unix  3      [ ]         STREAM     CONNECTED     12622    1/init               /run/systemd/journal/stdout
+unix  3      [ ]         DGRAM      CONNECTED     13539    655/systemd-timesyn  
+unix  3      [ ]         STREAM     CONNECTED     14220    1709/dbus-daemon     /run/user/1000/bus
+unix  3      [ ]         STREAM     CONNECTED     14184    2195/gsd-keyboard    
+unix  3      [ ]         STREAM     CONNECTED     159321   2344/xdg-desktop-po  
+unix  3      [ ]         STREAM     CONNECTED     14940    1/init               /run/systemd/journal/stdout
+unix  3      [ ]         STREAM     CONNECTED     8491     1709/dbus-daemon     /run/user/1000/bus
+unix  3      [ ]         STREAM     CONNECTED     13022    1709/dbus-daemon     /run/user/1000/bus
+unix  2      [ ACC ]     STREAM     LISTENING     14044    1742/xrdp-chansrv    /run/xrdp/sockdir/xrdpapi_10
+unix  3      [ ]         STREAM     CONNECTED     505830   84441/firefox        
+unix  3      [ ]         STREAM     CONNECTED     513587   83694/firefox        
+unix  3      [ ]         STREAM     CONNECTED     79514    712/snapd            /run/snapd-snap.socket
+unix  3      [ ]         STREAM     CONNECTED     18477    2246/xdg-desktop-po  
+unix  2      [ ACC ]     STREAM     LISTENING     15839    1953/gnome-keyring-  /run/user/1000/keyring/pkcs11
+unix  3      [ ]         STREAM     CONNECTED     17715    2458/xdg-desktop-po  
+unix  3      [ ]         STREAM     CONNECTED     15877    2081/goa-identity-s  
+unix  3      [ ]         STREAM     CONNECTED     2600     1/init               /run/systemd/journal/stdout
+unix  3      [ ]         DGRAM      CONNECTED     5342     1/init               
+unix  3      [ ]         STREAM     CONNECTED     14109    1924/gvfsd           
+unix  3      [ ]         STREAM     CONNECTED     557147   83694/firefox        
+unix  2      [ ]         DGRAM      CONNECTED     14063    1742/xrdp-chansrv    
+unix  2      [ ]         DGRAM      CONNECTED     1003     716/systemd-logind   
+unix  3      [ ]         STREAM     CONNECTED     2675     695/@dbus-daemon     /run/dbus/system_bus_socket
+unix  3      [ ]         STREAM     CONNECTED     7143     2047/power-profiles  
+unix  3      [ ]         STREAM     CONNECTED     335056   53066/seahorse       
+unix  3      [ ]         STREAM     CONNECTED     17709    2458/xdg-desktop-po  
+unix  2      [ ]         DGRAM      CONNECTED     14570    691/acpid            
+unix  3      [ ]         SEQPACKET  CONNECTED     556958   84276/firefox        
+unix  3      [ ]         STREAM     CONNECTED     1601     2484/snapd-desktop-  
+unix  3      [ ]         STREAM     CONNECTED     15909    1709/dbus-daemon     /run/user/1000/bus
+unix  3      [ ]         STREAM     CONNECTED     2679     695/@dbus-daemon     /run/dbus/system_bus_socket
+unix  3      [ ]         STREAM     CONNECTED     494506   84441/firefox        
+unix  3      [ ]         STREAM     CONNECTED     14148    1709/dbus-daemon     /run/user/1000/bus
+unix  3      [ ]         STREAM     CONNECTED     3484     695/@dbus-daemon     /run/dbus/system_bus_socket
+unix  3      [ ]         STREAM     CONNECTED     12933    1678/pipewire-media  
+unix  3      [ ]         STREAM     CONNECTED     6880     842/dockerd          
+unix  3      [ ]         STREAM     CONNECTED     14610    706/python3          
+unix  3      [ ]         STREAM     CONNECTED     17718    2373/tracker-miner-  
+unix  3      [ ]         STREAM     CONNECTED     4074     1709/dbus-daemon     /run/user/1000/bus
+unix  3      [ ]         STREAM     CONNECTED     11434    708/polkitd          
+unix  2      [ ]         DGRAM      CONNECTED     5431     1/init               
+unix  3      [ ]         SEQPACKET  CONNECTED     556957   83694/firefox        
+unix  3      [ ]         STREAM     CONNECTED     11021    1/init               /run/systemd/journal/stdout
+unix  3      [ ]         STREAM     CONNECTED     70467    2545/snapd-desktop-  
+unix  3      [ ]         STREAM     CONNECTED     18478    1/init               /run/systemd/journal/stdout
+unix  3      [ ]         STREAM     CONNECTED     9993     1709/dbus-daemon     /run/user/1000/bus
+unix  2      [ ACC ]     STREAM     LISTENING     12323    372/systemd-journal  /run/systemd/journal/io.systemd.journal
+unix  3      [ ]         STREAM     CONNECTED     8009     1/init               /run/systemd/journal/stdout
+unix  3      [ ]         STREAM     CONNECTED     14939    2245/gsd-disk-utili  
+unix  3      [ ]         STREAM     CONNECTED     17692    2315/ibus-x11        
+unix  2      [ ]         DGRAM      CONNECTED     6783     653/systemd-oomd     
+unix  3      [ ]         STREAM     CONNECTED     560135   84210/firefox        
+unix  3      [ ]         SEQPACKET  CONNECTED     560129   83694/firefox        
+unix  3      [ ]         STREAM     CONNECTED     18482    1709/dbus-daemon     /run/user/1000/bus
+unix  3      [ ]         STREAM     CONNECTED     14155    2147/packagekitd     
+unix  3      [ ]         STREAM     CONNECTED     9950     1/init               /run/systemd/journal/stdout
+unix  3      [ ]         STREAM     CONNECTED     11025    1/init               /run/systemd/journal/stdout
+unix  3      [ ]         STREAM     CONNECTED     13013    695/@dbus-daemon     /run/dbus/system_bus_socket
+unix  3      [ ]         STREAM     CONNECTED     9904     1679/pulseaudio      /run/user/1000/pulse/native
+unix  3      [ ]         STREAM     CONNECTED     20895    4575/update-notifie  
+unix  3      [ ]         STREAM     CONNECTED     7146     2164/at-spi2-regist  
+unix  3      [ ]         STREAM     CONNECTED     14000    1709/dbus-daemon     
+unix  3      [ ]         SEQPACKET  CONNECTED     516360   83694/firefox        
+unix  2      [ ]         DGRAM      CONNECTED     5851     718/wpa_supplicant   
+unix  2      [ ]         DGRAM      CONNECTED     12325    372/systemd-journal  
+unix  3      [ ]         STREAM     CONNECTED     1593     1709/dbus-daemon     /run/user/1000/bus
+unix  3      [ ]         STREAM     CONNECTED     1539     2130/gvfs-afc-volum  
+unix  3      [ ]         STREAM     CONNECTED     6139     1/init               /run/systemd/journal/stdout
+unix  3      [ ]         STREAM     CONNECTED     14112    1924/gvfsd           
+unix  3      [ ]         STREAM     CONNECTED     958      695/@dbus-daemon     
+unix  3      [ ]         STREAM     CONNECTED     516774   1843/dbus-daemon     /run/user/1000/at-spi/bus_10.0
+unix  3      [ ]         STREAM     CONNECTED     9490     1/init               /run/systemd/journal/stdout
+unix  3      [ ]         STREAM     CONNECTED     513675   83694/firefox        
+unix  3      [ ]         STREAM     CONNECTED     512749   1709/dbus-daemon     /run/user/1000/bus
+unix  3      [ ]         STREAM     CONNECTED     15865    2061/goa-daemon      
+unix  3      [ ]         STREAM     CONNECTED     7756     695/@dbus-daemon     /run/dbus/system_bus_socket
+unix  3      [ ]         STREAM     CONNECTED     12809    1326/containerd-shi  /run/containerd/s/59416134732d2859e7a30047595bcc488c720fe0f90c1b4a18159cbe2efed056
+unix  2      [ ]         DGRAM      CONNECTED     5843     694/avahi-daemon: r  
+unix  3      [ ]         STREAM     CONNECTED     560134   83694/firefox        
+unix  3      [ ]         STREAM     CONNECTED     16403    1/init               /run/systemd/journal/stdout
+unix  3      [ ]         STREAM     CONNECTED     15786    1717/xdg-permission  
+unix  3      [ ]         SEQPACKET  CONNECTED     561209   83694/firefox        
+unix  3      [ ]         STREAM     CONNECTED     8520     695/@dbus-daemon     /run/dbus/system_bus_socket
+unix  3      [ ]         STREAM     CONNECTED     8517     2203/gsd-print-noti  
+unix  3      [ ]         DGRAM      CONNECTED     3938     1670/systemd         
+unix  3      [ ]         STREAM     CONNECTED     10449    706/python3          
+unix  3      [ ]         SEQPACKET  CONNECTED     505403   83694/firefox        
+unix  3      [ ]         STREAM     CONNECTED     510353   2191/ibus-daemon     @/home/its/.cache/ibus/dbus-jv6gKWKN
+unix  3      [ ]         STREAM     CONNECTED     514431   82888/gnome-termina  
+unix  3      [ ]         STREAM     CONNECTED     45379    695/@dbus-daemon     /run/dbus/system_bus_socket
+unix  3      [ ]         STREAM     CONNECTED     11055    1688/Xorg            @/tmp/.X11-unix/X10
+unix  3      [ ]         STREAM     CONNECTED     518661   83694/firefox        
+unix  3      [ ]         STREAM     CONNECTED     13094    2472/gjs             
+unix  3      [ ]         STREAM     CONNECTED     10038    695/@dbus-daemon     /run/dbus/system_bus_socket
+unix  3      [ ]         STREAM     CONNECTED     14952    2275/gsd-printer     
+unix  3      [ ]         STREAM     CONNECTED     14167    1709/dbus-daemon     /run/user/1000/bus
+unix  3      [ ]         STREAM     CONNECTED     10885    1678/pipewire-media  
+unix  3      [ ]         STREAM     CONNECTED     9325     429/systemd-udevd    
+unix  3      [ ]         STREAM     CONNECTED     11838    1/init               /run/systemd/journal/stdout
+unix  3      [ ]         STREAM     CONNECTED     2978     1713/xdg-document-p  
+unix  3      [ ]         STREAM     CONNECTED     168597   2344/xdg-desktop-po  
+unix  3      [ ]         STREAM     CONNECTED     11064    695/@dbus-daemon     /run/dbus/system_bus_socket
+unix  3      [ ]         STREAM     CONNECTED     10032    2299/ibus-extension  
+unix  3      [ ]         STREAM     CONNECTED     11050    1843/dbus-daemon     /run/user/1000/at-spi/bus_10.0
+unix  3      [ ]         STREAM     CONNECTED     7168     2215/gsd-sharing     
+unix  3      [ ]         STREAM     CONNECTED     13012    695/@dbus-daemon     /run/dbus/system_bus_socket
+unix  3      [ ]         STREAM     CONNECTED     9806     1677/pipewire        
+unix  3      [ ]         STREAM     CONNECTED     11110    2551/gvfsd-metadata  
+unix  2      [ ]         DGRAM                    16385    2061/goa-daemon      
+unix  3      [ ]         STREAM     CONNECTED     502750   1709/dbus-daemon     /run/user/1000/bus
+unix  3      [ ]         STREAM     CONNECTED     13082    2373/tracker-miner-  
+unix  3      [ ]         STREAM     CONNECTED     13077    695/@dbus-daemon     /run/dbus/system_bus_socket
+unix  3      [ ]         STREAM     CONNECTED     11038    2209/gsd-screensave  
+unix  3      [ ]         STREAM     CONNECTED     9827     1679/pulseaudio      
+unix  2      [ ]         DGRAM      CONNECTED     2672     695/@dbus-daemon     
+unix  3      [ ]         STREAM     CONNECTED     216309   1967/gnome-shell     
+unix  3      [ ]         STREAM     CONNECTED     19509    1709/dbus-daemon     /run/user/1000/bus
+unix  3      [ ]         STREAM     CONNECTED     11073    2267/evolution-alar  
+unix  3      [ ]         STREAM     CONNECTED     14205    695/@dbus-daemon     /run/dbus/system_bus_socket
+unix  3      [ ]         STREAM     CONNECTED     6021     1/init               /run/systemd/journal/stdout
+unix  3      [ ]         SEQPACKET  CONNECTED     505383   83694/firefox        
+unix  3      [ ]         STREAM     CONNECTED     43382    1709/dbus-daemon     /run/user/1000/bus
+unix  3      [ ]         STREAM     CONNECTED     10036    2275/gsd-printer     
+unix  3      [ ]         STREAM     CONNECTED     19493    2223/gsd-wacom       
+unix  3      [ ]         STREAM     CONNECTED     12926    1/init               /run/systemd/journal/stdout
+unix  3      [ ]         STREAM     CONNECTED     566278   84970/cups-browsed   
+unix  3      [ ]         STREAM     CONNECTED     559257   695/@dbus-daemon     /run/dbus/system_bus_socket
+unix  3      [ ]         STREAM     CONNECTED     507338   82888/gnome-termina  
+unix  3      [ ]         STREAM     CONNECTED     1955     1679/pulseaudio      
+unix  3      [ ]         STREAM     CONNECTED     14210    2230/gsd-xsettings   
+unix  3      [ ]         STREAM     CONNECTED     16393    2192/gsd-datetime    
+unix  3      [ ]         STREAM     CONNECTED     11067    2196/gsd-media-keys  
+unix  2      [ ]         DGRAM      CONNECTED     3925     1670/systemd         
+unix  3      [ ]         SEQPACKET  CONNECTED     559276   83916/firefox        
+unix  3      [ ]         STREAM     CONNECTED     18494    2321/colord          
+unix  3      [ ]         STREAM     CONNECTED     10978    1709/dbus-daemon     /run/user/1000/bus
+unix  3      [ ]         STREAM     CONNECTED     10954    1/init               /run/systemd/journal/stdout
+unix  3      [ ]         STREAM     CONNECTED     43394    7647/gnome-calendar  
+unix  3      [ ]         STREAM     CONNECTED     1661     1/init               /run/systemd/journal/stdout
+unix  3      [ ]         STREAM     CONNECTED     13045    2223/gsd-wacom       
+unix  3      [ ]         STREAM     CONNECTED     15894    1937/gnome-session-  @/tmp/.ICE-unix/1937
+unix  3      [ ]         STREAM     CONNECTED     10927    1837/at-spi-bus-lau  
+unix  3      [ ]         STREAM     CONNECTED     2998     1742/xrdp-chansrv    
+unix  3      [ ]         STREAM     CONNECTED     2768     695/@dbus-daemon     /run/dbus/system_bus_socket
+unix  3      [ ]         STREAM     CONNECTED     13079    2191/ibus-daemon     @/home/its/.cache/ibus/dbus-jv6gKWKN
+unix  3      [ ]         STREAM     CONNECTED     504961   82888/gnome-termina  
+unix  3      [ ]         STREAM     CONNECTED     45200    1688/Xorg            @/tmp/.X11-unix/X10
+unix  3      [ ]         STREAM     CONNECTED     14200    1/init               /run/systemd/journal/stdout
+unix  2      [ ACC ]     STREAM     LISTENING     12611    767/containerd       /run/containerd/containerd.sock.ttrpc
+unix  3      [ ]         STREAM     CONNECTED     324261   53066/seahorse       
+unix  3      [ ]         STREAM     CONNECTED     13090    2472/gjs             
+unix  3      [ ]         STREAM     CONNECTED     11046    2190/gsd-color       
+unix  3      [ ]         STREAM     CONNECTED     13042    1/init               /run/systemd/journal/stdout
+unix  3      [ ]         STREAM     CONNECTED     9965     2102/udisksd         
+unix  3      [ ]         STREAM     CONNECTED     16387    2061/goa-daemon      
+unix  2      [ ACC ]     STREAM     LISTENING     12613    767/containerd       /run/containerd/containerd.sock
+unix  3      [ ]         STREAM     CONNECTED     324264   1709/dbus-daemon     /run/user/1000/bus
+unix  2      [ ]         DGRAM                    10026    1937/gnome-session-  
+unix  3      [ ]         STREAM     CONNECTED     8474     2086/dconf-service   
+unix  3      [ ]         STREAM     CONNECTED     14125    1709/dbus-daemon     /run/user/1000/bus
+unix  3      [ ]         SEQPACKET  CONNECTED     505382   83694/firefox        
+unix  3      [ ]         STREAM     CONNECTED     258420   1/init               /run/systemd/journal/stdout
+unix  3      [ ]         STREAM     CONNECTED     17656    1709/dbus-daemon     /run/user/1000/bus
+unix  3      [ ]         STREAM     CONNECTED     6142     1/init               /run/systemd/journal/stdout
+unix  3      [ ]         STREAM     CONNECTED     9896     1709/dbus-daemon     /run/user/1000/bus
+unix  3      [ ]         STREAM     CONNECTED     504576   1/init               /run/systemd/journal/stdout
+unix  3      [ ]         STREAM     CONNECTED     217732   2344/xdg-desktop-po  
+unix  3      [ ]         STREAM     CONNECTED     13066    2294/ibus-memconf    
+unix  3      [ ]         STREAM     CONNECTED     7158     1/init               /run/systemd/journal/stdout
+unix  3      [ ]         STREAM     CONNECTED     561211   83694/firefox        
+unix  3      [ ]         STREAM     CONNECTED     3041     2092/gvfs-udisks2-v  
+unix  2      [ ACC ]     STREAM     LISTENING     12652    842/dockerd          /var/run/docker/metrics.sock
+unix  3      [ ]         STREAM     CONNECTED     13614    1/init               /run/systemd/journal/stdout
+unix  2      [ ACC ]     STREAM     LISTENING     562428   1/init               /run/cups/cups.sock
+unix  3      [ ]         STREAM     CONNECTED     8519     2190/gsd-color       
+unix  3      [ ]         STREAM     CONNECTED     11062    1843/dbus-daemon     /run/user/1000/at-spi/bus_10.0
+unix  3      [ ]         STREAM     CONNECTED     207866   1843/dbus-daemon     /run/user/1000/at-spi/bus_10.0
+unix  3      [ ]         STREAM     CONNECTED     14957    2191/ibus-daemon     @/home/its/.cache/ibus/dbus-jv6gKWKN
+unix  3      [ ]         STREAM     CONNECTED     3777     1326/containerd-shi  
+unix  3      [ ]         STREAM     CONNECTED     1662     1/init               /run/systemd/journal/stdout
+unix  3      [ ]         STREAM     CONNECTED     13086    2246/xdg-desktop-po  
+unix  3      [ ]         STREAM     CONNECTED     19463    1688/Xorg            @/tmp/.X11-unix/X10
+unix  3      [ ]         STREAM     CONNECTED     9600     843/kerneloops       
+unix  3      [ ]         STREAM     CONNECTED     326402   1/init               /run/systemd/journal/stdout
+unix  3      [ ]         STREAM     CONNECTED     1570     1709/dbus-daemon     /run/user/1000/bus
+unix  3      [ ]         SEQPACKET  CONNECTED     559275   83694/firefox        
+unix  2      [ ]         DGRAM                    82539    2373/tracker-miner-  
+unix  3      [ ]         STREAM     CONNECTED     19462    2190/gsd-color       
+unix  3      [ ]         STREAM     CONNECTED     518828   83694/firefox        
+unix  3      [ ]         STREAM     CONNECTED     258421   1/init               /run/systemd/journal/stdout
+unix  3      [ ]         STREAM     CONNECTED     14208    2196/gsd-media-keys  
+unix  3      [ ]         STREAM     CONNECTED     13054    2198/gsd-power       
+unix  3      [ ]         STREAM     CONNECTED     9948     2061/goa-daemon      
+unix  3      [ ]         STREAM     CONNECTED     6095     1953/gnome-keyring-  
+unix  3      [ ]         STREAM     CONNECTED     10901    1713/xdg-document-p  
+unix  3      [ ]         STREAM     CONNECTED     19488    1709/dbus-daemon     /run/user/1000/bus
+unix  3      [ ]         STREAM     CONNECTED     11061    2196/gsd-media-keys  
+unix  3      [ ]         STREAM     CONNECTED     3016     1935/gvfsd-fuse      
+unix  2      [ ]         DGRAM                    10884    1678/pipewire-media  
+unix  3      [ ]         STREAM     CONNECTED     16441    2373/tracker-miner-  
+unix  2      [ ]         DGRAM      CONNECTED     3915     1671/(sd-pam)        
+unix  3      [ ]         STREAM     CONNECTED     557590   1/init               /run/systemd/journal/stdout
+unix  3      [ ]         STREAM     CONNECTED     519141   85268/sudo           
+unix  3      [ ]         STREAM     CONNECTED     502749   1843/dbus-daemon     /run/user/1000/at-spi/bus_10.0
+unix  3      [ ]         STREAM     CONNECTED     13068    2299/ibus-extension  
+unix  3      [ ]         STREAM     CONNECTED     18484    695/@dbus-daemon     /run/dbus/system_bus_socket
+unix  3      [ ]         STREAM     CONNECTED     16400    2196/gsd-media-keys  
+unix  3      [ ]         STREAM     CONNECTED     9905     2053/accounts-daemo  
+unix  3      [ ]         STREAM     CONNECTED     11068    2191/ibus-daemon     
+unix  3      [ ]         STREAM     CONNECTED     3026     1967/gnome-shell     
+unix  3      [ ]         STREAM     CONNECTED     10462    697/NetworkManager   
+unix  3      [ ]         STREAM     CONNECTED     559272   83911/firefox        
+unix  3      [ ]         STREAM     CONNECTED     3053     1709/dbus-daemon     /run/user/1000/bus
+unix  3      [ ]         STREAM     CONNECTED     43381    7647/gnome-calendar  
+unix  3      [ ]         STREAM     CONNECTED     13100    2545/snapd-desktop-  
+unix  3      [ ]         STREAM     CONNECTED     10037    695/@dbus-daemon     /run/dbus/system_bus_socket
+unix  3      [ ]         STREAM     CONNECTED     16388    2102/udisksd         
+unix  3      [ ]         STREAM     CONNECTED     9828     1679/pulseaudio      
+unix  3      [ ]         STREAM     CONNECTED     561182   83694/firefox        
+unix  3      [ ]         STREAM     CONNECTED     11102    2458/xdg-desktop-po  
+unix  3      [ ]         STREAM     CONNECTED     1535     1/init               /run/systemd/journal/stdout
+unix  3      [ ]         STREAM     CONNECTED     10478    771/ModemManager     
+unix  3      [ ]         STREAM     CONNECTED     564364   695/@dbus-daemon     /run/dbus/system_bus_socket
+unix  3      [ ]         STREAM     CONNECTED     505829   83694/firefox        
+unix  3      [ ]         SEQPACKET  CONNECTED     505404   83911/firefox        
+unix  3      [ ]         STREAM     CONNECTED     514429   82888/gnome-termina  
+unix  3      [ ]         STREAM     CONNECTED     14219    1709/dbus-daemon     /run/user/1000/bus
+unix  3      [ ]         STREAM     CONNECTED     19484    2198/gsd-power       
+unix  3      [ ]         STREAM     CONNECTED     10014    2169/gjs             
+unix  3      [ ]         STREAM     CONNECTED     9814     1677/pipewire        /run/user/1000/pipewire-0
+unix  3      [ ]         STREAM     CONNECTED     519140   85267/sudo           
+unix  2      [ ACC ]     STREAM     LISTENING     567448   1742/xrdp-chansrv    /run/xrdp/sockdir/xrdp_chansrv_audio_out_socket_10
+unix  3      [ ]         STREAM     CONNECTED     561212   84368/firefox        
+unix  2      [ ACC ]     STREAM     LISTENING     567449   1742/xrdp-chansrv    /run/xrdp/sockdir/xrdp_chansrv_audio_in_socket_10
+unix  3      [ ]         STREAM     CONNECTED     163482   8661/gvfsd-network   /run/user/1000/gvfsd/socket-K3yH4bLU
+unix  3      [ ]         STREAM     CONNECTED     19508    1709/dbus-daemon     /run/user/1000/bus
+unix  3      [ ]         STREAM     CONNECTED     10694    767/containerd       
+unix  3      [ ]         SEQPACKET  CONNECTED     505827   83694/firefox        
+unix  3      [ ]         STREAM     CONNECTED     260572   48508/hv_vss_daemon  
+unix  3      [ ]         STREAM     CONNECTED     14209    1679/pulseaudio      /run/user/1000/pulse/native
+unix  3      [ ]         STREAM     CONNECTED     6024     1/init               /run/systemd/journal/stdout
+unix  2      [ ACC ]     STREAM     LISTENING     7123     1688/Xorg            /tmp/.X11-unix/X10
+unix  3      [ ]         STREAM     CONNECTED     3782     1301/containerd-shi  
+unix  3      [ ]         STREAM     CONNECTED     490554   2472/gjs             
+unix  3      [ ]         STREAM     CONNECTED     13059    2223/gsd-wacom       
+unix  3      [ ]         STREAM     CONNECTED     11049    2195/gsd-keyboard    
+unix  3      [ ]         STREAM     CONNECTED     17660    1709/dbus-daemon     /run/user/1000/bus
+unix  3      [ ]         STREAM     CONNECTED     16390    2154/gvfsd-trash     
+unix  3      [ ]         STREAM     CONNECTED     2975     1713/xdg-document-p  
+unix  3      [ ]         STREAM     CONNECTED     1639     1/init               /run/systemd/journal/stdout
+unix  3      [ ]         SEQPACKET  CONNECTED     505390   83872/firefox        
+unix  3      [ ]         STREAM     CONNECTED     7759     695/@dbus-daemon     /run/dbus/system_bus_socket
+unix  3      [ ]         STREAM     CONNECTED     3788     1300/containerd-shi  
+unix  3      [ ]         STREAM     CONNECTED     18498    1688/Xorg            @/tmp/.X11-unix/X10
+unix  3      [ ]         STREAM     CONNECTED     18492    1709/dbus-daemon     /run/user/1000/bus
+unix  3      [ ]         STREAM     CONNECTED     13057    2230/gsd-xsettings   
+unix  3      [ ]         STREAM     CONNECTED     10992    2143/gvfs-mtp-volum  
+unix  3      [ ]         STREAM     CONNECTED     9876     1687/gnome-session-  
+unix  3      [ ]         STREAM     CONNECTED     11086    1967/gnome-shell     
+unix  3      [ ]         STREAM     CONNECTED     3017     1967/gnome-shell     
+unix  3      [ ]         STREAM     CONNECTED     8511     2220/gsd-sound       
+unix  3      [ ]         STREAM     CONNECTED     10693    712/snapd            
+unix  3      [ ]         STREAM     CONNECTED     505628   84278/firefox        
+unix  3      [ ]         SEQPACKET  CONNECTED     505625   83694/firefox        
+unix  3      [ ]         STREAM     CONNECTED     19495    2230/gsd-xsettings   
+unix  3      [ ]         STREAM     CONNECTED     7791     1688/Xorg            @/tmp/.X11-unix/X10
+unix  3      [ ]         STREAM     CONNECTED     9815     1677/pipewire        /run/user/1000/pipewire-0
+unix  3      [ ]         STREAM     CONNECTED     566297   84970/cups-browsed   
+unix  3      [ ]         STREAM     CONNECTED     518829   84289/firefox        
+unix  3      [ ]         STREAM     CONNECTED     2673     695/@dbus-daemon     
+unix  3      [ ]         STREAM     CONNECTED     17693    1688/Xorg            @/tmp/.X11-unix/X10
+unix  3      [ ]         STREAM     CONNECTED     10445    1/init               
+unix  3      [ ]         STREAM     CONNECTED     559677   84368/firefox        
+unix  3      [ ]         STREAM     CONNECTED     13083    1709/dbus-daemon     /run/user/1000/bus
+unix  3      [ ]         STREAM     CONNECTED     9812     1709/dbus-daemon     /run/user/1000/bus
+unix  3      [ ]         STREAM     CONNECTED     3903     1670/systemd         
+unix  3      [ ]         STREAM     CONNECTED     9818     1717/xdg-permission  
+unix  3      [ ]         STREAM     CONNECTED     5878     777/python3          
+unix  3      [ ]         STREAM     CONNECTED     162681   2344/xdg-desktop-po  
+unix  3      [ ]         STREAM     CONNECTED     11063    2196/gsd-media-keys  
+unix  3      [ ]         STREAM     CONNECTED     505627   83694/firefox        
+unix  3      [ ]         STREAM     CONNECTED     14211    1843/dbus-daemon     /run/user/1000/at-spi/bus_10.0
+unix  3      [ ]         STREAM     CONNECTED     13055    1688/Xorg            @/tmp/.X11-unix/X10
+unix  3      [ ]         STREAM     CONNECTED     9987     1709/dbus-daemon     /run/user/1000/bus
+unix  3      [ ]         STREAM     CONNECTED     3012     1709/dbus-daemon     /run/user/1000/bus
+unix  3      [ ]         STREAM     CONNECTED     8528     1709/dbus-daemon     /run/user/1000/bus
+unix  3      [ ]         STREAM     CONNECTED     19487    1709/dbus-daemon     /run/user/1000/bus
+unix  3      [ ]         STREAM     CONNECTED     13613    1/init               /run/systemd/journal/stdout
+unix  3      [ ]         STREAM     CONNECTED     170053   2154/gvfsd-trash     /run/user/1000/gvfsd/socket-lRigOYlO
+unix  3      [ ]         STREAM     CONNECTED     11071    2215/gsd-sharing     
+unix  3      [ ]         STREAM     CONNECTED     14018    1709/dbus-daemon     /run/user/1000/bus
+unix  2      [ ACC ]     STREAM     LISTENING     7514     842/dockerd          /var/run/docker/libnetwork/78b4929e50ba.sock
+unix  2      [ ]         DGRAM                    7970     1679/pulseaudio      
+unix  3      [ ]         STREAM     CONNECTED     15852    1688/Xorg            @/tmp/.X11-unix/X10
+unix  3      [ ]         STREAM     CONNECTED     10120    2883/snap            
+unix  3      [ ]         STREAM     CONNECTED     10065    695/@dbus-daemon     /run/dbus/system_bus_socket
+unix  3      [ ]         STREAM     CONNECTED     18483    2198/gsd-power       
+unix  3      [ ]         STREAM     CONNECTED     19461    2209/gsd-screensave  
+unix  3      [ ]         STREAM     CONNECTED     6141     1/init               /run/systemd/journal/stdout
+unix  3      [ ]         STREAM     CONNECTED     6020     1677/pipewire        
+unix  3      [ ]         STREAM     CONNECTED     10073    712/snapd            /run/snapd-snap.socket
+unix  3      [ ]         STREAM     CONNECTED     16446    2432/ibus-engine-si  
+unix  3      [ ]         STREAM     CONNECTED     8390     1670/systemd         
+unix  3      [ ]         STREAM     CONNECTED     562435   84967/cupsd          /run/cups/cups.sock
+unix  3      [ ]         STREAM     CONNECTED     559271   83694/firefox        
+unix  3      [ ]         STREAM     CONNECTED     505380   83694/firefox        
+unix  3      [ ]         STREAM     CONNECTED     1537     1/init               /run/systemd/journal/stdout
+unix  3      [ ]         STREAM     CONNECTED     9813     1709/dbus-daemon     /run/user/1000/bus
+unix  3      [ ]         STREAM     CONNECTED     518992   84970/cups-browsed   
+unix  3      [ ]         STREAM     CONNECTED     10968    2047/power-profiles  
+unix  3      [ ]         DGRAM      CONNECTED     2452     429/systemd-udevd    
+unix  3      [ ]         STREAM     CONNECTED     38489    8661/gvfsd-network   
+unix  3      [ ]         STREAM     CONNECTED     8518     695/@dbus-daemon     /run/dbus/system_bus_socket
+unix  3      [ ]         STREAM     CONNECTED     3038     2069/evolution-cale  
+unix  2      [ ACC ]     STREAM     LISTENING     14907    1816/ssh-agent       /tmp/ssh-XXXXXXDuGhtc/agent.1687
+unix  3      [ ]         STREAM     CONNECTED     42041    7647/gnome-calendar  
+unix  3      [ ]         STREAM     CONNECTED     562436   84967/cupsd          /run/cups/cups.sock
+unix  3      [ ]         STREAM     CONNECTED     505630   84276/firefox        
+unix  3      [ ]         STREAM     CONNECTED     10119    2883/snap            
+unix  3      [ ]         STREAM     CONNECTED     7155     2198/gsd-power       
+unix  3      [ ]         STREAM     CONNECTED     3496     695/@dbus-daemon     /run/dbus/system_bus_socket
+unix  3      [ ]         STREAM     CONNECTED     518662   84276/firefox        
+unix  2      [ ]         DGRAM                    11093    2190/gsd-color       
+unix  3      [ ]         STREAM     CONNECTED     16414    2322/ibus-portal     
+unix  3      [ ]         STREAM     CONNECTED     10886    1678/pipewire-media  
+unix  2      [ ACC ]     STREAM     LISTENING     41711    8999/ssh-agent       /run/user/1000/keyring/.ssh
+unix  3      [ ]         STREAM     CONNECTED     16448    2191/ibus-daemon     @/home/its/.cache/ibus/dbus-jv6gKWKN
+unix  3      [ ]         STREAM     CONNECTED     11092    2344/xdg-desktop-po  
+unix  2      [ ]         DGRAM                    9968     2102/udisksd         
+unix  3      [ ]         STREAM     CONNECTED     9817     1709/dbus-daemon     /run/user/1000/bus
+unix  3      [ ]         STREAM     CONNECTED     505629   83694/firefox        
+unix  3      [ ]         STREAM     CONNECTED     14240    1677/pipewire        /run/user/1000/pipewire-0
+unix  3      [ ]         STREAM     CONNECTED     19467    2195/gsd-keyboard    
+unix  3      [ ]         STREAM     CONNECTED     524248   84542/gedit          
+unix  3      [ ]         STREAM     CONNECTED     14239    2246/xdg-desktop-po  
+unix  3      [ ]         STREAM     CONNECTED     10991    2130/gvfs-afc-volum  
+unix  3      [ ]         SEQPACKET  CONNECTED     561210   84368/firefox        
+unix  3      [ ]         DGRAM      CONNECTED     10875    1/init               
+unix  3      [ ]         STREAM     CONNECTED     7782     1709/dbus-daemon     /run/user/1000/bus
+unix  3      [ ]         STREAM     CONNECTED     8445     1937/gnome-session-  
+unix  3      [ ]         STREAM     CONNECTED     9849     1688/Xorg            @/tmp/.X11-unix/X10
+unix  3      [ ]         STREAM     CONNECTED     18501    2545/snapd-desktop-  
+unix  3      [ ]         STREAM     CONNECTED     13048    1/init               /run/systemd/journal/stdout
+unix  3      [ ]         STREAM     CONNECTED     13020    1/init               /run/systemd/journal/stdout
+unix  3      [ ]         STREAM     CONNECTED     16396    2218/gsd-smartcard   
+unix  3      [ ]         STREAM     CONNECTED     44552    1679/pulseaudio      /run/user/1000/pulse/native
+unix  3      [ ]         STREAM     CONNECTED     7724     695/@dbus-daemon     /run/dbus/system_bus_socket
+unix  3      [ ]         STREAM     CONNECTED     6861     1/init               /run/systemd/journal/stdout
+unix  3      [ ]         STREAM     CONNECTED     212217   1679/pulseaudio      /run/user/1000/pulse/native
+unix  3      [ ]         STREAM     CONNECTED     10031    1/init               /run/systemd/journal/stdout
+unix  3      [ ]         STREAM     CONNECTED     6108     1/init               /run/systemd/journal/stdout
+unix  3      [ ]         DGRAM      CONNECTED     3937     1670/systemd         
+unix  3      [ ]         SEQPACKET  CONNECTED     505626   84289/firefox        
+unix  3      [ ]         STREAM     CONNECTED     16394    1709/dbus-daemon     /run/user/1000/bus
+unix  3      [ ]         STREAM     CONNECTED     566295   84970/cups-browsed   
+unix  3      [ ]         STREAM     CONNECTED     7775     1/init               /run/systemd/journal/stdout
+unix  3      [ ]         STREAM     CONNECTED     2674     695/@dbus-daemon     
+unix  3      [ ]         STREAM     CONNECTED     42181    2472/gjs             
+unix  3      [ ]         STREAM     CONNECTED     15962    1709/dbus-daemon     /run/user/1000/bus
+unix  3      [ ]         STREAM     CONNECTED     559676   83694/firefox        
+unix  3      [ ]         SEQPACKET  CONNECTED     505389   83694/firefox        
+unix  3      [ ]         STREAM     CONNECTED     10072    1709/dbus-daemon     /run/user/1000/bus
+unix  3      [ ]         STREAM     CONNECTED     12970    1709/dbus-daemon     /run/user/1000/bus
+unix  3      [ ]         STREAM     CONNECTED     13388    1/init               /run/systemd/journal/stdout
+unix  3      [ ]         STREAM     CONNECTED     565271   84967/cupsd          
+unix  3      [ ]         STREAM     CONNECTED     47279    8832/gvfsd-dnssd     
+unix  3      [ ]         STREAM     CONNECTED     6075     1937/gnome-session-  
+unix  2      [ ]         DGRAM      CONNECTED     519139   85267/sudo           
+unix  3      [ ]         STREAM     CONNECTED     8527     2191/ibus-daemon     @/home/its/.cache/ibus/dbus-jv6gKWKN
+unix  3      [ ]         STREAM     CONNECTED     2689     777/python3          
+unix  3      [ ]         STREAM     CONNECTED     2678     695/@dbus-daemon     /run/dbus/system_bus_socket
+unix  3      [ ]         STREAM     CONNECTED     16407    1709/dbus-daemon     /run/user/1000/bus
+unix  3      [ ]         STREAM     CONNECTED     19486    2198/gsd-power       
+unix  3      [ ]         STREAM     CONNECTED     10018    2203/gsd-print-noti  
+unix  3      [ ]         STREAM     CONNECTED     1019     695/@dbus-daemon     /run/dbus/system_bus_socket
+unix  3      [ ]         STREAM     CONNECTED     3414     704/irqbalance       
+unix  3      [ ]         STREAM     CONNECTED     16453    1688/Xorg            @/tmp/.X11-unix/X10
+unix  3      [ ]         STREAM     CONNECTED     13087    1709/dbus-daemon     /run/user/1000/bus
+unix  2      [ ]         DGRAM                    11082    2321/colord          
+unix  3      [ ]         STREAM     CONNECTED     13076    2267/evolution-alar  
+unix  3      [ ]         STREAM     CONNECTED     9995     2139/gvfs-goa-volum  
+unix  3      [ ]         STREAM     CONNECTED     10887    1678/pipewire-media  
+unix  2      [ ]         DGRAM                    14212    2196/gsd-media-keys  
+unix  3      [ ]         DGRAM      CONNECTED     10876    1/init               
+unix  3      [ ]         STREAM     CONNECTED     11087    2191/ibus-daemon     @/home/its/.cache/ibus/dbus-jv6gKWKN
+unix  3      [ ]         STREAM     CONNECTED     557591   1/init               /run/systemd/journal/stdout
+unix  3      [ ]         STREAM     CONNECTED     564360   695/@dbus-daemon     /run/dbus/system_bus_socket
+unix  3      [ ]         STREAM     CONNECTED     559755   84542/gedit          
+unix  3      [ ]         STREAM     CONNECTED     504956   82888/gnome-termina  
+unix  3      [ ]         STREAM     CONNECTED     14203    1688/Xorg            @/tmp/.X11-unix/X10
+unix  3      [ ]         STREAM     CONNECTED     7776     1/init               /run/systemd/journal/stdout
+unix  3      [ ]         STREAM     CONNECTED     14041    1709/dbus-daemon     /run/user/1000/bus
+unix  3      [ ]         STREAM     CONNECTED     13023    1/init               /run/systemd/journal/stdout
+unix  3      [ ]         STREAM     CONNECTED     7682     695/@dbus-daemon     /run/dbus/system_bus_socket
+unix  3      [ ]         DGRAM      CONNECTED     2453     429/systemd-udevd    
+unix  3      [ ]         STREAM     CONNECTED     11122    2545/snapd-desktop-  
+unix  2      [ ]         DGRAM      CONNECTED     9532     778/xrdp-sesman      
+unix  3      [ ]         STREAM     CONNECTED     16447    2432/ibus-engine-si  
+unix  3      [ ]         STREAM     CONNECTED     8526     2322/ibus-portal     
+unix  3      [ ]         STREAM     CONNECTED     9959     695/@dbus-daemon     /run/dbus/system_bus_socket
+unix  3      [ ]         SEQPACKET  CONNECTED     505828   84441/firefox        
+unix  3      [ ]         STREAM     CONNECTED     514432   82888/gnome-termina  
+unix  3      [ ]         STREAM     CONNECTED     11041    1/init               /run/systemd/journal/stdout
+unix  3      [ ]         STREAM     CONNECTED     10000    2143/gvfs-mtp-volum  
+unix  3      [ ]         STREAM     CONNECTED     566296   84970/cups-browsed   
+unix  3      [ ]         STREAM     CONNECTED     19485    1843/dbus-daemon     /run/user/1000/at-spi/bus_10.0
+unix  3      [ ]         STREAM     CONNECTED     5879     777/python3          
+unix  3      [ ]         STREAM     CONNECTED     561183   84278/firefox        
+unix  3      [ ]         STREAM     CONNECTED     322474   53066/seahorse       
+unix  2      [ ACC ]     STREAM     LISTENING     567450   1742/xrdp-chansrv    /home/its/.pcsc10/pcscd.comm
+unix  3      [ ]         STREAM     CONNECTED     564337   1679/pulseaudio      /run/user/1000/pulse/native
+unix  3      [ ]         STREAM     CONNECTED     20874    712/snapd            /run/snapd.socket
+unix  3      [ ]         STREAM     CONNECTED     14201    1688/Xorg            @/tmp/.X11-unix/X10
+unix  3      [ ]         STREAM     CONNECTED     7726     695/@dbus-daemon     /run/dbus/system_bus_socket
+unix  3      [ ]         STREAM     CONNECTED     7698     695/@dbus-daemon     /run/dbus/system_bus_socket
+unix  3      [ ]         STREAM     CONNECTED     10033    1843/dbus-daemon     /run/user/1000/at-spi/bus_10.0
+unix  3      [ ]         STREAM     CONNECTED     10900    1723/fusermount3     
+unix  3      [ ]         STREAM     CONNECTED     2800     767/containerd       /run/containerd/containerd.sock.ttrpc
+unix  2      [ ]         DGRAM      CONNECTED     2448     429/systemd-udevd    
+unix  3      [ ]         STREAM     CONNECTED     42042    695/@dbus-daemon     /run/dbus/system_bus_socket
+unix  2      [ ]         DGRAM                    10956    1953/gnome-keyring-  
+unix  3      [ ]         STREAM     CONNECTED     5926     1301/containerd-shi  /run/containerd/s/7600e97945d147b9052ca7406a7c9fe600efed6c56af3aba01177ecd67c682d6
+unix  3      [ ]         STREAM     CONNECTED     47281    8832/gvfsd-dnssd     /run/user/1000/gvfsd/socket-bh9d2r8e
+unix  3      [ ]         STREAM     CONNECTED     19515    695/@dbus-daemon     /run/dbus/system_bus_socket
+unix  3      [ ]         STREAM     CONNECTED     7326     1/init               /run/systemd/journal/stdout
+unix  3      [ ]         STREAM     CONNECTED     564362   695/@dbus-daemon     /run/dbus/system_bus_socket
+unix  3      [ ]         STREAM     CONNECTED     486141   2191/ibus-daemon     @/home/its/.cache/ibus/dbus-jv6gKWKN
+unix  3      [ ]         STREAM     CONNECTED     10061    1688/Xorg            @/tmp/.X11-unix/X10
+unix  3      [ ]         STREAM     CONNECTED     7843     695/@dbus-daemon     /run/dbus/system_bus_socket
+unix  3      [ ]         STREAM     CONNECTED     10047    2344/xdg-desktop-po  
+unix  3      [ ]         STREAM     CONNECTED     518915   1688/Xorg            @/tmp/.X11-unix/X10
+unix  3      [ ]         STREAM     CONNECTED     494109   1688/Xorg            @/tmp/.X11-unix/X10
+unix  3      [ ]         STREAM     CONNECTED     9989     2135/gvfs-gphoto2-v  
+unix  3      [ ]         STREAM     CONNECTED     7102     1/init               /run/systemd/journal/stdout
+unix  3      [ ]         STREAM     CONNECTED     11080    2299/ibus-extension  
+unix  3      [ ]         STREAM     CONNECTED     1576     1/init               /run/systemd/journal/stdout
+unix  2      [ ]         DGRAM      CONNECTED     9558     802/xrdp             
+unix  3      [ ]         STREAM     CONNECTED     2682     695/@dbus-daemon     /run/dbus/system_bus_socket
+unix  3      [ ]         STREAM     CONNECTED     326403   1/init               /run/systemd/journal/stdout
+unix  3      [ ]         STREAM     CONNECTED     8501     1843/dbus-daemon     /run/user/1000/at-spi/bus_10.0
+unix  3      [ ]         STREAM     CONNECTED     13093    2472/gjs             
+unix  3      [ ]         STREAM     CONNECTED     11794    1709/dbus-daemon     /run/user/1000/bus
+unix  3      [ ]         STREAM     CONNECTED     14197    2230/gsd-xsettings   
+unix  3      [ ]         STREAM     CONNECTED     1475     767/containerd       /run/containerd/containerd.sock.ttrpc
+unix  2      [ ]         DGRAM      CONNECTED     257378   48505/hv_kvp_daemon  
+unix  3      [ ]         STREAM     CONNECTED     11113    2551/gvfsd-metadata  
+unix  3      [ ]         STREAM     CONNECTED     15881    1709/dbus-daemon     /run/user/1000/bus
+unix  2      [ ]         DGRAM      CONNECTED     10955    1953/gnome-keyring-  
+unix  2      [ ACC ]     STREAM     LISTENING     5922     1301/containerd-shi  /run/containerd/s/7600e97945d147b9052ca7406a7c9fe600efed6c56af3aba01177ecd67c682d6
+unix  2      [ ACC ]     STREAM     LISTENING     12805    1300/containerd-shi  /run/containerd/s/ded1d1f18a26927f7d80270545efbfe371f1de72e15a53393bc332c2175c8d54
+unix  3      [ ]         STREAM     CONNECTED     1575     1/init               /run/systemd/journal/stdout
+unix  3      [ ]         STREAM     CONNECTED     10030    1709/dbus-daemon     /run/user/1000/bus
+unix  3      [ ]         STREAM     CONNECTED     3941     1670/systemd         
+unix  3      [ ]         STREAM     CONNECTED     565264   84967/cupsd          
+unix  3      [ ]         STREAM     CONNECTED     324262   53066/seahorse       
+unix  3      [ ]         STREAM     CONNECTED     11075    2321/colord          
+unix  3      [ ]         STREAM     CONNECTED     14970    1843/dbus-daemon     /run/user/1000/at-spi/bus_10.0
+unix  3      [ ]         STREAM     CONNECTED     10034    2299/ibus-extension  
+unix  3      [ ]         STREAM     CONNECTED     13021    1/init               /run/systemd/journal/stdout
+unix  2      [ ]         DGRAM                    10461    697/NetworkManager   
+unix  2      [ ACC ]     STREAM     LISTENING     5824     654/systemd-resolve  /run/systemd/resolve/io.systemd.Resolve
+unix  3      [ ]         STREAM     CONNECTED     494112   1679/pulseaudio      /run/user/1000/pulse/native
+unix  3      [ ]         STREAM     CONNECTED     255265   48505/hv_kvp_daemon  
+unix  3      [ ]         STREAM     CONNECTED     14956    2294/ibus-memconf    
+unix  3      [ ]         STREAM     CONNECTED     16415    2322/ibus-portal     
+unix  3      [ ]         STREAM     CONNECTED     10957    1953/gnome-keyring-  
+unix  3      [ ]         STREAM     CONNECTED     9774     767/containerd       /run/containerd/containerd.sock.ttrpc
+unix  2      [ ACC ]     STREAM     LISTENING     8446     1937/gnome-session-  @/tmp/.ICE-unix/1937
+unix  2      [ ACC ]     STREAM     LISTENING     7122     1688/Xorg            @/tmp/.X11-unix/X10
+unix  2      [ ACC ]     SEQPACKET  LISTENING     557179   83764/crashhelper    @snap.firefox.gecko-crash-helper-pipe.83694
+unix  2      [ ACC ]     STREAM     LISTENING     13060    2191/ibus-daemon     @/home/its/.cache/ibus/dbus-jv6gKWKN
+

@@ -1,0 +1,461 @@
+16:47:33.046283 lo    In  IP 127.0.0.1.60374 > 127.0.0.1.32001: Flags [S], seq 2484797297, win 65495, options [mss 65495,sackOK,TS val 1328561268 ecr 0,nop,wscale 7], length 0
+E..<wv@.@..C..........}....q.........0.........
+O0<t........
+16:47:33.046295 lo    In  IP 127.0.0.1.32001 > 127.0.0.1.60374: Flags [S.], seq 1423653746, ack 2484797298, win 65483, options [mss 65495,sackOK,TS val 1328561268 ecr 1328561268,nop,wscale 7], length 0
+E..<..@.@.<.........}...T.;r...r.....0.........
+O0<tO0<t....
+16:47:33.046305 lo    In  IP 127.0.0.1.60374 > 127.0.0.1.32001: Flags [.], ack 1, win 512, options [nop,nop,TS val 1328561268 ecr 1328561268], length 0
+E..4ww@.@..J..........}....rT.;s.....(.....
+O0<tO0<t
+16:47:33.046447 lo    In  IP 127.0.0.1.60374 > 127.0.0.1.32001: Flags [P.], seq 1:205, ack 1, win 512, options [nop,nop,TS val 1328561269 ecr 1328561268], length 204
+E...wx@.@..}..........}....rT.;s...........
+O0<uO0<tPOST /login HTTP/1.1
+Host: 127.0.0.1:32001
+User-Agent: python-requests/2.25.1
+Accept-Encoding: gzip, deflate
+Accept: */*
+Connection: keep-alive
+Content-Length: 46
+Content-Type: application/json
+
+
+16:47:33.046452 lo    In  IP 127.0.0.1.32001 > 127.0.0.1.60374: Flags [.], ack 205, win 510, options [nop,nop,TS val 1328561269 ecr 1328561269], length 0
+E..4p.@.@..	........}...T.;s...>.....(.....
+O0<uO0<u
+16:47:33.046461 lo    In  IP 127.0.0.1.60374 > 127.0.0.1.32001: Flags [P.], seq 205:251, ack 1, win 512, options [nop,nop,TS val 1328561269 ecr 1328561269], length 46
+E..bwy@.@.............}....>T.;s.....V.....
+O0<uO0<u{"username": "admin", "password": "adminpass"}
+16:47:33.046464 lo    In  IP 127.0.0.1.32001 > 127.0.0.1.60374: Flags [.], ack 251, win 510, options [nop,nop,TS val 1328561269 ecr 1328561269], length 0
+E..4p.@.@...........}...T.;s...l.....(.....
+O0<uO0<u
+16:47:33.048632 lo    In  IP 127.0.0.1.32001 > 127.0.0.1.60374: Flags [P.], seq 1:18, ack 251, win 512, options [nop,nop,TS val 1328561271 ecr 1328561269], length 17
+E..Ep.@.@...........}...T.;s...l.....9.....
+O0<wO0<uHTTP/1.0 200 OK
+
+16:47:33.048656 lo    In  IP 127.0.0.1.60374 > 127.0.0.1.32001: Flags [.], ack 18, win 512, options [nop,nop,TS val 1328561271 ecr 1328561271], length 0
+E..4wz@.@..G..........}....lT.;......(.....
+O0<wO0<w
+16:47:33.048758 lo    In  IP 127.0.0.1.32001 > 127.0.0.1.60374: Flags [P.], seq 18:264, ack 251, win 512, options [nop,nop,TS val 1328561271 ecr 1328561271], length 246
+E..*p.@.@...........}...T.;....l...........
+O0<wO0<wContent-Type: application/json
+Content-Length: 64
+Vary: Cookie
+Set-Cookie: session=eyJ1c2VybmFtZSI6ImFkbWluIn0.aULQlQ.QK9j0EQzM6X-UNrt5b6nqp46nfo; HttpOnly; Path=/
+Server: Werkzeug/2.0.2 Python/3.10.12
+Date: Wed, 17 Dec 2025 15:47:33 GMT
+
+
+16:47:33.048777 lo    In  IP 127.0.0.1.60374 > 127.0.0.1.32001: Flags [.], ack 264, win 511, options [nop,nop,TS val 1328561271 ecr 1328561271], length 0
+E..4w{@.@..F..........}....lT.<z.....(.....
+O0<wO0<w
+16:47:33.048807 lo    In  IP 127.0.0.1.32001 > 127.0.0.1.60374: Flags [P.], seq 264:328, ack 251, win 512, options [nop,nop,TS val 1328561271 ecr 1328561271], length 64
+E..tp.@.@...........}...T.<z...l.....h.....
+O0<wO0<w{
+  "dati": "Login effettuato con successo", 
+  "esito": true
+}
+
+16:47:33.048813 lo    In  IP 127.0.0.1.60374 > 127.0.0.1.32001: Flags [.], ack 328, win 511, options [nop,nop,TS val 1328561271 ecr 1328561271], length 0
+E..4w|@.@..E..........}....lT.<......(.....
+O0<wO0<w
+16:47:33.048845 lo    In  IP 127.0.0.1.32001 > 127.0.0.1.60374: Flags [F.], seq 328, ack 251, win 512, options [nop,nop,TS val 1328561271 ecr 1328561271], length 0
+E..4p.@.@...........}...T.<....l.....(.....
+O0<wO0<w
+16:47:33.049277 lo    In  IP 127.0.0.1.60374 > 127.0.0.1.32001: Flags [F.], seq 251, ack 329, win 512, options [nop,nop,TS val 1328561271 ecr 1328561271], length 0
+E..4w}@.@..D..........}....lT.<......(.....
+O0<wO0<w
+16:47:33.049291 lo    In  IP 127.0.0.1.32001 > 127.0.0.1.60374: Flags [.], ack 252, win 512, options [nop,nop,TS val 1328561271 ecr 1328561271], length 0
+E..4p.@.@...........}...T.<....m.....(.....
+O0<wO0<w
+16:47:33.050193 lo    In  IP 127.0.0.1.60386 > 127.0.0.1.32001: Flags [S], seq 3725626769, win 65495, options [mss 65495,sackOK,TS val 1328561272 ecr 0,nop,wscale 7], length 0
+E..<..@.@.p...........}..............0.........
+O0<x........
+16:47:33.050200 lo    In  IP 127.0.0.1.32001 > 127.0.0.1.60386: Flags [S.], seq 2827634646, ack 3725626770, win 65483, options [mss 65495,sackOK,TS val 1328561272 ecr 1328561272,nop,wscale 7], length 0
+E..<..@.@.<.........}.....G..........0.........
+O0<xO0<x....
+16:47:33.050207 lo    In  IP 127.0.0.1.60386 > 127.0.0.1.32001: Flags [.], ack 1, win 512, options [nop,nop,TS val 1328561272 ecr 1328561272], length 0
+E..4..@.@.p...........}.......G......(.....
+O0<xO0<x
+16:47:33.050244 lo    In  IP 127.0.0.1.60386 > 127.0.0.1.32001: Flags [P.], seq 1:288, ack 1, win 512, options [nop,nop,TS val 1328561272 ecr 1328561272], length 287
+E..S..@.@.o...........}.......G......G.....
+O0<xO0<xPOST /register HTTP/1.1
+Host: 127.0.0.1:32001
+User-Agent: python-requests/2.25.1
+Accept-Encoding: gzip, deflate
+Accept: */*
+Connection: keep-alive
+Cookie: session=eyJ1c2VybmFtZSI6ImFkbWluIn0.aULQlQ.QK9j0EQzM6X-UNrt5b6nqp46nfo
+Content-Length: 42
+Content-Type: application/json
+
+
+16:47:33.050248 lo    In  IP 127.0.0.1.32001 > 127.0.0.1.60386: Flags [.], ack 288, win 510, options [nop,nop,TS val 1328561272 ecr 1328561272], length 0
+E..4.>@.@...........}.....G..........(.....
+O0<xO0<x
+16:47:33.050255 lo    In  IP 127.0.0.1.60386 > 127.0.0.1.32001: Flags [P.], seq 288:330, ack 1, win 512, options [nop,nop,TS val 1328561272 ecr 1328561272], length 42
+E..^..@.@.p...........}.......G......R.....
+O0<xO0<x{"username": "mario", "password": "12345"}
+16:47:33.050258 lo    In  IP 127.0.0.1.32001 > 127.0.0.1.60386: Flags [.], ack 330, win 510, options [nop,nop,TS val 1328561272 ecr 1328561272], length 0
+E..4.?@.@...........}.....G..........(.....
+O0<xO0<x
+16:47:33.051594 lo    In  IP 127.0.0.1.32001 > 127.0.0.1.60386: Flags [P.], seq 1:18, ack 330, win 512, options [nop,nop,TS val 1328561274 ecr 1328561272], length 17
+E..E.@@.@..p........}.....G..........9.....
+O0<zO0<xHTTP/1.0 200 OK
+
+16:47:33.051619 lo    In  IP 127.0.0.1.60386 > 127.0.0.1.32001: Flags [.], ack 18, win 512, options [nop,nop,TS val 1328561274 ecr 1328561274], length 0
+E..4..@.@.p...........}.......G......(.....
+O0<zO0<z
+16:47:33.051670 lo    In  IP 127.0.0.1.32001 > 127.0.0.1.60386: Flags [P.], seq 18:162, ack 330, win 512, options [nop,nop,TS val 1328561274 ecr 1328561274], length 144
+E....A@.@.~.........}.....G................
+O0<zO0<zContent-Type: application/json
+Content-Length: 58
+Vary: Cookie
+Server: Werkzeug/2.0.2 Python/3.10.12
+Date: Wed, 17 Dec 2025 15:47:33 GMT
+
+
+16:47:33.051688 lo    In  IP 127.0.0.1.60386 > 127.0.0.1.32001: Flags [.], ack 162, win 511, options [nop,nop,TS val 1328561274 ecr 1328561274], length 0
+E..4..@.@.p...........}.......Hx.....(.....
+O0<zO0<z
+16:47:33.051708 lo    In  IP 127.0.0.1.32001 > 127.0.0.1.60386: Flags [P.], seq 162:220, ack 330, win 512, options [nop,nop,TS val 1328561274 ecr 1328561274], length 58
+E..n.B@.@..E........}.....Hx.........b.....
+O0<zO0<z{
+  "dati": "Utente mario registrato", 
+  "esito": true
+}
+
+16:47:33.051726 lo    In  IP 127.0.0.1.60386 > 127.0.0.1.32001: Flags [.], ack 220, win 511, options [nop,nop,TS val 1328561274 ecr 1328561274], length 0
+E..4..@.@.p...........}.......H......(.....
+O0<zO0<z
+16:47:33.051758 lo    In  IP 127.0.0.1.32001 > 127.0.0.1.60386: Flags [F.], seq 220, ack 330, win 512, options [nop,nop,TS val 1328561274 ecr 1328561274], length 0
+E..4.C@.@..~........}.....H..........(.....
+O0<zO0<z
+16:47:33.051984 lo    In  IP 127.0.0.1.60386 > 127.0.0.1.32001: Flags [F.], seq 330, ack 221, win 512, options [nop,nop,TS val 1328561274 ecr 1328561274], length 0
+E..4..@.@.p...........}.......H......(.....
+O0<zO0<z
+16:47:33.051995 lo    In  IP 127.0.0.1.32001 > 127.0.0.1.60386: Flags [.], ack 331, win 512, options [nop,nop,TS val 1328561274 ecr 1328561274], length 0
+E..4.D@.@..}........}.....H..........(.....
+O0<zO0<z
+16:47:33.052856 lo    In  IP 127.0.0.1.60402 > 127.0.0.1.32001: Flags [S], seq 2332043817, win 65495, options [mss 65495,sackOK,TS val 1328561275 ecr 0,nop,wscale 7], length 0
+E..<..@.@.............}...*).........0.........
+O0<{........
+16:47:33.052863 lo    In  IP 127.0.0.1.32001 > 127.0.0.1.60402: Flags [S.], seq 3547674237, ack 2332043818, win 65483, options [mss 65495,sackOK,TS val 1328561275 ecr 1328561275,nop,wscale 7], length 0
+E..<..@.@.<.........}....u6}..**.....0.........
+O0<{O0<{....
+16:47:33.052870 lo    In  IP 127.0.0.1.60402 > 127.0.0.1.32001: Flags [.], ack 1, win 512, options [nop,nop,TS val 1328561275 ecr 1328561275], length 0
+E..4..@.@.............}...**.u6~.....(.....
+O0<{O0<{
+16:47:33.052907 lo    In  IP 127.0.0.1.60402 > 127.0.0.1.32001: Flags [P.], seq 1:233, ack 1, win 512, options [nop,nop,TS val 1328561275 ecr 1328561275], length 232
+E.....@.@.............}...**.u6~...........
+O0<{O0<{GET /logout HTTP/1.1
+Host: 127.0.0.1:32001
+User-Agent: python-requests/2.25.1
+Accept-Encoding: gzip, deflate
+Accept: */*
+Connection: keep-alive
+Cookie: session=eyJ1c2VybmFtZSI6ImFkbWluIn0.aULQlQ.QK9j0EQzM6X-UNrt5b6nqp46nfo
+
+
+16:47:33.052911 lo    In  IP 127.0.0.1.32001 > 127.0.0.1.60402: Flags [.], ack 233, win 510, options [nop,nop,TS val 1328561275 ecr 1328561275], length 0
+E..4.F@.@..{........}....u6~..+......(.....
+O0<{O0<{
+16:47:33.054261 lo    In  IP 127.0.0.1.32001 > 127.0.0.1.60402: Flags [P.], seq 1:18, ack 233, win 512, options [nop,nop,TS val 1328561276 ecr 1328561275], length 17
+E..E.G@.@..i........}....u6~..+......9.....
+O0<|O0<{HTTP/1.0 200 OK
+
+16:47:33.054282 lo    In  IP 127.0.0.1.60402 > 127.0.0.1.32001: Flags [.], ack 18, win 512, options [nop,nop,TS val 1328561276 ecr 1328561276], length 0
+E..4..@.@.............}...+..u6......(.....
+O0<|O0<|
+16:47:33.054409 lo    In  IP 127.0.0.1.32001 > 127.0.0.1.60402: Flags [P.], seq 18:242, ack 233, win 512, options [nop,nop,TS val 1328561276 ecr 1328561276], length 224
+E....H@.@...........}....u6...+............
+O0<|O0<|Content-Type: application/json
+Content-Length: 52
+Vary: Cookie
+Set-Cookie: session=; Expires=Thu, 01 Jan 1970 00:00:00 GMT; Max-Age=0; Path=/
+Server: Werkzeug/2.0.2 Python/3.10.12
+Date: Wed, 17 Dec 2025 15:47:33 GMT
+
+
+16:47:33.054472 lo    In  IP 127.0.0.1.60402 > 127.0.0.1.32001: Flags [.], ack 242, win 511, options [nop,nop,TS val 1328561277 ecr 1328561276], length 0
+E..4.	@.@.............}...+..u7o.....(.....
+O0<}O0<|
+16:47:33.054515 lo    In  IP 127.0.0.1.32001 > 127.0.0.1.60402: Flags [P.], seq 242:294, ack 233, win 512, options [nop,nop,TS val 1328561277 ecr 1328561277], length 52
+E..h.I@.@..D........}....u7o..+......\.....
+O0<}O0<}{
+  "dati": "Logout effettuato", 
+  "esito": true
+}
+
+16:47:33.054519 lo    In  IP 127.0.0.1.60402 > 127.0.0.1.32001: Flags [.], ack 294, win 511, options [nop,nop,TS val 1328561277 ecr 1328561277], length 0
+E..4.
+@.@.............}...+..u7......(.....
+O0<}O0<}
+16:47:33.054549 lo    In  IP 127.0.0.1.32001 > 127.0.0.1.60402: Flags [F.], seq 294, ack 233, win 512, options [nop,nop,TS val 1328561277 ecr 1328561277], length 0
+E..4.J@.@..w........}....u7...+......(.....
+O0<}O0<}
+16:47:33.054902 lo    In  IP 127.0.0.1.60402 > 127.0.0.1.32001: Flags [F.], seq 233, ack 295, win 512, options [nop,nop,TS val 1328561277 ecr 1328561277], length 0
+E..4..@.@.............}...+..u7......(.....
+O0<}O0<}
+16:47:33.054913 lo    In  IP 127.0.0.1.32001 > 127.0.0.1.60402: Flags [.], ack 234, win 512, options [nop,nop,TS val 1328561277 ecr 1328561277], length 0
+E..4.K@.@..v........}....u7...+......(.....
+O0<}O0<}
+16:47:33.055619 lo    In  IP 127.0.0.1.60414 > 127.0.0.1.32001: Flags [S], seq 1408391126, win 65495, options [mss 65495,sackOK,TS val 1328561278 ecr 0,nop,wscale 7], length 0
+E..<..@.@.v...........}.S.W..........0.........
+O0<~........
+16:47:33.055626 lo    In  IP 127.0.0.1.32001 > 127.0.0.1.60414: Flags [S.], seq 322222790, ack 1408391127, win 65483, options [mss 65495,sackOK,TS val 1328561278 ecr 1328561278,nop,wscale 7], length 0
+E..<..@.@.<.........}....4..S.W......0.........
+O0<~O0<~....
+16:47:33.055633 lo    In  IP 127.0.0.1.60414 > 127.0.0.1.32001: Flags [.], ack 1, win 512, options [nop,nop,TS val 1328561278 ecr 1328561278], length 0
+E..4..@.@.v...........}.S.W..4.......(.....
+O0<~O0<~
+16:47:33.055665 lo    In  IP 127.0.0.1.60414 > 127.0.0.1.32001: Flags [P.], seq 1:205, ack 1, win 512, options [nop,nop,TS val 1328561278 ecr 1328561278], length 204
+E.....@.@.u...........}.S.W..4.............
+O0<~O0<~POST /login HTTP/1.1
+Host: 127.0.0.1:32001
+User-Agent: python-requests/2.25.1
+Accept-Encoding: gzip, deflate
+Accept: */*
+Connection: keep-alive
+Content-Length: 42
+Content-Type: application/json
+
+
+16:47:33.055668 lo    In  IP 127.0.0.1.32001 > 127.0.0.1.60414: Flags [.], ack 205, win 510, options [nop,nop,TS val 1328561278 ecr 1328561278], length 0
+E..41.@.@...........}....4..S.X......(.....
+O0<~O0<~
+16:47:33.055675 lo    In  IP 127.0.0.1.60414 > 127.0.0.1.32001: Flags [P.], seq 205:247, ack 1, win 512, options [nop,nop,TS val 1328561278 ecr 1328561278], length 42
+E..^..@.@.v...........}.S.X..4.......R.....
+O0<~O0<~{"username": "mario", "password": "12345"}
+16:47:33.055678 lo    In  IP 127.0.0.1.32001 > 127.0.0.1.60414: Flags [.], ack 247, win 510, options [nop,nop,TS val 1328561278 ecr 1328561278], length 0
+E..41.@.@...........}....4..S.X......(.....
+O0<~O0<~
+16:47:33.057108 lo    In  IP 127.0.0.1.32001 > 127.0.0.1.60414: Flags [P.], seq 1:18, ack 247, win 512, options [nop,nop,TS val 1328561279 ecr 1328561278], length 17
+E..E1 @.@...........}....4..S.X......9.....
+O0<.O0<~HTTP/1.0 200 OK
+
+16:47:33.057132 lo    In  IP 127.0.0.1.60414 > 127.0.0.1.32001: Flags [.], ack 18, win 512, options [nop,nop,TS val 1328561279 ecr 1328561279], length 0
+E..4..@.@.v...........}.S.X..4.......(.....
+O0<.O0<.
+16:47:33.057333 lo    In  IP 127.0.0.1.32001 > 127.0.0.1.60414: Flags [P.], seq 18:264, ack 247, win 512, options [nop,nop,TS val 1328561279 ecr 1328561279], length 246
+E..*1!@.@.
+.........}....4..S.X............
+O0<.O0<.Content-Type: application/json
+Content-Length: 64
+Vary: Cookie
+Set-Cookie: session=eyJ1c2VybmFtZSI6Im1hcmlvIn0.aULQlQ.N6svfK2e8NqBU_XOuoDGF4UeKlc; HttpOnly; Path=/
+Server: Werkzeug/2.0.2 Python/3.10.12
+Date: Wed, 17 Dec 2025 15:47:33 GMT
+
+
+16:47:33.057355 lo    In  IP 127.0.0.1.60414 > 127.0.0.1.32001: Flags [.], ack 264, win 511, options [nop,nop,TS val 1328561279 ecr 1328561279], length 0
+E..4..@.@.v...........}.S.X..4.......(.....
+O0<.O0<.
+16:47:33.057367 lo    In  IP 127.0.0.1.32001 > 127.0.0.1.60414: Flags [P.], seq 264:328, ack 247, win 512, options [nop,nop,TS val 1328561279 ecr 1328561279], length 64
+E..t1"@.@..`........}....4..S.X......h.....
+O0<.O0<.{
+  "dati": "Login effettuato con successo", 
+  "esito": true
+}
+
+16:47:33.057370 lo    In  IP 127.0.0.1.60414 > 127.0.0.1.32001: Flags [.], ack 328, win 511, options [nop,nop,TS val 1328561279 ecr 1328561279], length 0
+E..4..@.@.v...........}.S.X..4.......(.....
+O0<.O0<.
+16:47:33.057394 lo    In  IP 127.0.0.1.32001 > 127.0.0.1.60414: Flags [F.], seq 328, ack 247, win 512, options [nop,nop,TS val 1328561279 ecr 1328561279], length 0
+E..41#@.@...........}....4..S.X......(.....
+O0<.O0<.
+16:47:33.057860 lo    In  IP 127.0.0.1.60414 > 127.0.0.1.32001: Flags [F.], seq 247, ack 329, win 512, options [nop,nop,TS val 1328561280 ecr 1328561279], length 0
+E..4..@.@.v...........}.S.X..4.......(.....
+O0<.O0<.
+16:47:33.057872 lo    In  IP 127.0.0.1.32001 > 127.0.0.1.60414: Flags [.], ack 248, win 512, options [nop,nop,TS val 1328561280 ecr 1328561280], length 0
+E..41$@.@...........}....4..S.X......(.....
+O0<.O0<.
+16:47:33.058784 lo    In  IP 127.0.0.1.60420 > 127.0.0.1.32001: Flags [S], seq 1443823782, win 65495, options [mss 65495,sackOK,TS val 1328561281 ecr 0,nop,wscale 7], length 0
+E..<..@.@.9...........}.V............0.........
+O0<.........
+16:47:33.058792 lo    In  IP 127.0.0.1.32001 > 127.0.0.1.60420: Flags [S.], seq 1768184348, ack 1443823783, win 65483, options [mss 65495,sackOK,TS val 1328561281 ecr 1328561281,nop,wscale 7], length 0
+E..<..@.@.<.........}...idZ.V........0.........
+O0<.O0<.....
+16:47:33.058798 lo    In  IP 127.0.0.1.60420 > 127.0.0.1.32001: Flags [.], ack 1, win 512, options [nop,nop,TS val 1328561281 ecr 1328561281], length 0
+E..4..@.@.9...........}.V...idZ......(.....
+O0<.O0<.
+16:47:33.058832 lo    In  IP 127.0.0.1.60420 > 127.0.0.1.32001: Flags [P.], seq 1:288, ack 1, win 512, options [nop,nop,TS val 1328561281 ecr 1328561281], length 287
+E..S..@.@.7...........}.V...idZ......G.....
+O0<.O0<.POST /add_item HTTP/1.1
+Host: 127.0.0.1:32001
+User-Agent: python-requests/2.25.1
+Accept-Encoding: gzip, deflate
+Accept: */*
+Connection: keep-alive
+Cookie: session=eyJ1c2VybmFtZSI6Im1hcmlvIn0.aULQlQ.N6svfK2e8NqBU_XOuoDGF4UeKlc
+Content-Length: 50
+Content-Type: application/json
+
+
+16:47:33.058836 lo    In  IP 127.0.0.1.32001 > 127.0.0.1.60420: Flags [.], ack 288, win 510, options [nop,nop,TS val 1328561281 ecr 1328561281], length 0
+E..4..@.@..;........}...idZ.V........(.....
+O0<.O0<.
+16:47:33.058843 lo    In  IP 127.0.0.1.60420 > 127.0.0.1.32001: Flags [P.], seq 288:338, ack 1, win 512, options [nop,nop,TS val 1328561281 ecr 1328561281], length 50
+E..f..@.@.8...........}.V...idZ......Z.....
+O0<.O0<.{"name": "Smartphone", "description": "iPhone 15"}
+16:47:33.058845 lo    In  IP 127.0.0.1.32001 > 127.0.0.1.60420: Flags [.], ack 338, win 510, options [nop,nop,TS val 1328561281 ecr 1328561281], length 0
+E..4..@.@..:........}...idZ.V........(.....
+O0<.O0<.
+16:47:33.061340 lo    In  IP 127.0.0.1.32001 > 127.0.0.1.60420: Flags [P.], seq 1:18, ack 338, win 512, options [nop,nop,TS val 1328561283 ecr 1328561281], length 17
+E..E..@.@..(........}...idZ.V........9.....
+O0<.O0<.HTTP/1.0 200 OK
+
+16:47:33.061366 lo    In  IP 127.0.0.1.60420 > 127.0.0.1.32001: Flags [.], ack 18, win 512, options [nop,nop,TS val 1328561283 ecr 1328561283], length 0
+E..4..@.@.9...........}.V...idZ......(.....
+O0<.O0<.
+16:47:33.061439 lo    In  IP 127.0.0.1.32001 > 127.0.0.1.60420: Flags [P.], seq 18:148, ack 338, win 512, options [nop,nop,TS val 1328561284 ecr 1328561283], length 130
+E.....@.@...........}...idZ.V..............
+O0<.O0<.Content-Type: application/json
+Content-Length: 52
+Server: Werkzeug/2.0.2 Python/3.10.12
+Date: Wed, 17 Dec 2025 15:47:33 GMT
+
+
+16:47:33.061444 lo    In  IP 127.0.0.1.60420 > 127.0.0.1.32001: Flags [.], ack 148, win 511, options [nop,nop,TS val 1328561284 ecr 1328561284], length 0
+E..4..@.@.9...........}.V...idZ......(.....
+O0<.O0<.
+16:47:33.061454 lo    In  IP 127.0.0.1.32001 > 127.0.0.1.60420: Flags [P.], seq 148:200, ack 338, win 512, options [nop,nop,TS val 1328561284 ecr 1328561284], length 52
+E..h..@.@...........}...idZ.V........\.....
+O0<.O0<.{
+  "dati": "Elemento aggiunto", 
+  "esito": true
+}
+
+16:47:33.061457 lo    In  IP 127.0.0.1.60420 > 127.0.0.1.32001: Flags [.], ack 200, win 511, options [nop,nop,TS val 1328561284 ecr 1328561284], length 0
+E..4..@.@.9...........}.V...idZ......(.....
+O0<.O0<.
+16:47:33.061487 lo    In  IP 127.0.0.1.32001 > 127.0.0.1.60420: Flags [F.], seq 200, ack 338, win 512, options [nop,nop,TS val 1328561284 ecr 1328561284], length 0
+E..4..@.@..6........}...idZ.V........(.....
+O0<.O0<.
+16:47:33.061769 lo    In  IP 127.0.0.1.60420 > 127.0.0.1.32001: Flags [F.], seq 338, ack 201, win 512, options [nop,nop,TS val 1328561284 ecr 1328561284], length 0
+E..4..@.@.9...........}.V...idZ......(.....
+O0<.O0<.
+16:47:33.061786 lo    In  IP 127.0.0.1.32001 > 127.0.0.1.60420: Flags [.], ack 339, win 512, options [nop,nop,TS val 1328561284 ecr 1328561284], length 0
+E..4..@.@..5........}...idZ.V........(.....
+O0<.O0<.
+16:47:33.062810 lo    In  IP 127.0.0.1.60430 > 127.0.0.1.32001: Flags [S], seq 3769483339, win 65495, options [mss 65495,sackOK,TS val 1328561285 ecr 0,nop,wscale 7], length 0
+E..<..@.@.............}....K.........0.........
+O0<.........
+16:47:33.062848 lo    In  IP 127.0.0.1.32001 > 127.0.0.1.60430: Flags [S.], seq 199127640, ack 3769483340, win 65483, options [mss 65495,sackOK,TS val 1328561285 ecr 1328561285,nop,wscale 7], length 0
+E..<..@.@.<.........}.....rX...L.....0.........
+O0<.O0<.....
+16:47:33.062855 lo    In  IP 127.0.0.1.60430 > 127.0.0.1.32001: Flags [.], ack 1, win 512, options [nop,nop,TS val 1328561285 ecr 1328561285], length 0
+E..4..@.@.............}....L..rY.....(.....
+O0<.O0<.
+16:47:33.062889 lo    In  IP 127.0.0.1.60430 > 127.0.0.1.32001: Flags [P.], seq 1:236, ack 1, win 512, options [nop,nop,TS val 1328561285 ecr 1328561285], length 235
+E.....@.@..1..........}....L..rY...........
+O0<.O0<.GET /get_items HTTP/1.1
+Host: 127.0.0.1:32001
+User-Agent: python-requests/2.25.1
+Accept-Encoding: gzip, deflate
+Accept: */*
+Connection: keep-alive
+Cookie: session=eyJ1c2VybmFtZSI6Im1hcmlvIn0.aULQlQ.N6svfK2e8NqBU_XOuoDGF4UeKlc
+
+
+16:47:33.062893 lo    In  IP 127.0.0.1.32001 > 127.0.0.1.60430: Flags [.], ack 236, win 510, options [nop,nop,TS val 1328561285 ecr 1328561285], length 0
+E..4&M@.@..u........}.....rY...7.....(.....
+O0<.O0<.
+16:47:33.064095 lo    In  IP 127.0.0.1.32001 > 127.0.0.1.60430: Flags [P.], seq 1:18, ack 236, win 512, options [nop,nop,TS val 1328561286 ecr 1328561285], length 17
+E..E&N@.@..c........}.....rY...7.....9.....
+O0<.O0<.HTTP/1.0 200 OK
+
+16:47:33.064115 lo    In  IP 127.0.0.1.60430 > 127.0.0.1.32001: Flags [.], ack 18, win 512, options [nop,nop,TS val 1328561286 ecr 1328561286], length 0
+E..4..@.@.............}....7..rj.....(.....
+O0<.O0<.
+16:47:33.064155 lo    In  IP 127.0.0.1.32001 > 127.0.0.1.60430: Flags [P.], seq 18:148, ack 236, win 512, options [nop,nop,TS val 1328561286 ecr 1328561286], length 130
+E...&O@.@...........}.....rj...7...........
+O0<.O0<.Content-Type: application/json
+Content-Length: 32
+Server: Werkzeug/2.0.2 Python/3.10.12
+Date: Wed, 17 Dec 2025 15:47:33 GMT
+
+
+16:47:33.064158 lo    In  IP 127.0.0.1.60430 > 127.0.0.1.32001: Flags [.], ack 148, win 511, options [nop,nop,TS val 1328561286 ecr 1328561286], length 0
+E..4..@.@.............}....7..r......(.....
+O0<.O0<.
+16:47:33.064164 lo    In  IP 127.0.0.1.32001 > 127.0.0.1.60430: Flags [P.], seq 148:180, ack 236, win 512, options [nop,nop,TS val 1328561286 ecr 1328561286], length 32
+E..T&P@.@..R........}.....r....7.....H.....
+O0<.O0<.{
+  "Smartphone": "iPhone 15"
+}
+
+16:47:33.064166 lo    In  IP 127.0.0.1.60430 > 127.0.0.1.32001: Flags [.], ack 180, win 511, options [nop,nop,TS val 1328561286 ecr 1328561286], length 0
+E..4..@.@.............}....7..s......(.....
+O0<.O0<.
+16:47:33.064191 lo    In  IP 127.0.0.1.32001 > 127.0.0.1.60430: Flags [F.], seq 180, ack 236, win 512, options [nop,nop,TS val 1328561286 ecr 1328561286], length 0
+E..4&Q@.@..q........}.....s....7.....(.....
+O0<.O0<.
+16:47:33.064517 lo    In  IP 127.0.0.1.60430 > 127.0.0.1.32001: Flags [F.], seq 236, ack 181, win 512, options [nop,nop,TS val 1328561287 ecr 1328561286], length 0
+E..4..@.@.............}....7..s......(.....
+O0<.O0<.
+16:47:33.064530 lo    In  IP 127.0.0.1.32001 > 127.0.0.1.60430: Flags [.], ack 237, win 512, options [nop,nop,TS val 1328561287 ecr 1328561287], length 0
+E..4&R@.@..p........}.....s....8.....(.....
+O0<.O0<.
+16:47:33.065297 lo    In  IP 127.0.0.1.60446 > 127.0.0.1.32001: Flags [S], seq 2900122790, win 65495, options [mss 65495,sackOK,TS val 1328561287 ecr 0,nop,wscale 7], length 0
+E..<.;@.@.:...........}...\..........0.........
+O0<.........
+16:47:33.065305 lo    In  IP 127.0.0.1.32001 > 127.0.0.1.60446: Flags [S.], seq 3727145756, ack 2900122791, win 65483, options [mss 65495,sackOK,TS val 1328561287 ecr 1328561287,nop,wscale 7], length 0
+E..<..@.@.<.........}....'....\......0.........
+O0<.O0<.....
+16:47:33.065311 lo    In  IP 127.0.0.1.60446 > 127.0.0.1.32001: Flags [.], ack 1, win 512, options [nop,nop,TS val 1328561287 ecr 1328561287], length 0
+E..4.<@.@.:...........}...\..'.......(.....
+O0<.O0<.
+16:47:33.065350 lo    In  IP 127.0.0.1.60446 > 127.0.0.1.32001: Flags [P.], seq 1:233, ack 1, win 512, options [nop,nop,TS val 1328561287 ecr 1328561287], length 232
+E....=@.@.9...........}...\..'.............
+O0<.O0<.GET /logout HTTP/1.1
+Host: 127.0.0.1:32001
+User-Agent: python-requests/2.25.1
+Accept-Encoding: gzip, deflate
+Accept: */*
+Connection: keep-alive
+Cookie: session=eyJ1c2VybmFtZSI6Im1hcmlvIn0.aULQlQ.N6svfK2e8NqBU_XOuoDGF4UeKlc
+
+
+16:47:33.065353 lo    In  IP 127.0.0.1.32001 > 127.0.0.1.60446: Flags [.], ack 233, win 510, options [nop,nop,TS val 1328561287 ecr 1328561287], length 0
+E..4?D@.@..}........}....'....]......(.....
+O0<.O0<.
+16:47:33.066460 lo    In  IP 127.0.0.1.32001 > 127.0.0.1.60446: Flags [P.], seq 1:18, ack 233, win 512, options [nop,nop,TS val 1328561289 ecr 1328561287], length 17
+E..E?E@.@..k........}....'....]......9.....
+O0<.O0<.HTTP/1.0 200 OK
+
+16:47:33.066498 lo    In  IP 127.0.0.1.60446 > 127.0.0.1.32001: Flags [.], ack 18, win 512, options [nop,nop,TS val 1328561289 ecr 1328561289], length 0
+E..4.>@.@.:...........}...]..'.......(.....
+O0<.O0<.
+16:47:33.066547 lo    In  IP 127.0.0.1.32001 > 127.0.0.1.60446: Flags [P.], seq 18:242, ack 233, win 512, options [nop,nop,TS val 1328561289 ecr 1328561289], length 224
+E...?F@.@...........}....'....]............
+O0<.O0<.Content-Type: application/json
+Content-Length: 52
+Vary: Cookie
+Set-Cookie: session=; Expires=Thu, 01 Jan 1970 00:00:00 GMT; Max-Age=0; Path=/
+Server: Werkzeug/2.0.2 Python/3.10.12
+Date: Wed, 17 Dec 2025 15:47:33 GMT
+
+
+16:47:33.066564 lo    In  IP 127.0.0.1.60446 > 127.0.0.1.32001: Flags [.], ack 242, win 511, options [nop,nop,TS val 1328561289 ecr 1328561289], length 0
+E..4.?@.@.:...........}...]..'.......(.....
+O0<.O0<.
+16:47:33.066573 lo    In  IP 127.0.0.1.32001 > 127.0.0.1.60446: Flags [P.], seq 242:294, ack 233, win 512, options [nop,nop,TS val 1328561289 ecr 1328561289], length 52
+E..h?G@.@..F........}....'....]......\.....
+O0<.O0<.{
+  "dati": "Logout effettuato", 
+  "esito": true
+}
+
+16:47:33.066576 lo    In  IP 127.0.0.1.60446 > 127.0.0.1.32001: Flags [.], ack 294, win 511, options [nop,nop,TS val 1328561289 ecr 1328561289], length 0
+E..4.@@.@.:...........}...]..'.B.....(.....
+O0<.O0<.
+16:47:33.066656 lo    In  IP 127.0.0.1.32001 > 127.0.0.1.60446: Flags [F.], seq 294, ack 233, win 512, options [nop,nop,TS val 1328561289 ecr 1328561289], length 0
+E..4?H@.@..y........}....'.B..]......(.....
+O0<.O0<.
+16:47:33.066988 lo    In  IP 127.0.0.1.60446 > 127.0.0.1.32001: Flags [F.], seq 233, ack 295, win 512, options [nop,nop,TS val 1328561289 ecr 1328561289], length 0
+E..4.A@.@.:...........}...]..'.C.....(.....
+O0<.O0<.
+16:47:33.067000 lo    In  IP 127.0.0.1.32001 > 127.0.0.1.60446: Flags [.], ack 234, win 512, options [nop,nop,TS val 1328561289 ecr 1328561289], length 0
+E..4?I@.@..x........}....'.C..]......(.....
+O0<.O0<.
+

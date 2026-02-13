@@ -1,0 +1,9 @@
+
+DEFINE ipset serverip = { *.*.*.*:* };
+DEFINE AR "BucoNero"
+	CONDITION
+		net.ipdst is in serverip
+	ACTION
+		ANSWER "<p>Richiesta accettata correttamente</p>"
+	;
+
